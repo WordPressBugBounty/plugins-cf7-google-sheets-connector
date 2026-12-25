@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: GSheetConnector for CF7\n"
-"POT-Creation-Date: 2026-11-21 16:34+0530\n"
+"POT-Creation-Date: 2026-12-25 17:21+0530\n"
 "PO-Revision-Date: 2025-11-01 15:44+0530\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -25,103 +25,109 @@ msgstr ""
 msgid "Idle while CF7 Google Sheet Connector PRO is active."
 msgstr ""
 
-#: google-sheet-connector.php:307 includes/pages/google-sheet-settings.php:410
+#: google-sheet-connector.php:313 includes/pages/google-sheet-settings.php:409
 msgid "Settings"
 msgstr ""
 
-#: google-sheet-connector.php:1087
+#: google-sheet-connector.php:1093
 msgid "View Documentation"
 msgstr ""
 
-#: google-sheet-connector.php:1087 includes/pages/admin-footer.php:108
+#: google-sheet-connector.php:1093 includes/pages/admin-footer.php:108
 msgid "Docs"
 msgstr ""
 
-#: google-sheet-connector.php:1088
+#: google-sheet-connector.php:1094
 msgid "Get Support"
 msgstr ""
 
-#: google-sheet-connector.php:1088 includes/pages/admin-footer.php:128
+#: google-sheet-connector.php:1094 includes/pages/admin-footer.php:128
 msgid "Support"
 msgstr ""
 
-#: google-sheet-connector.php:1194
+#: google-sheet-connector.php:1200
 msgid ""
 "Google Sheet Connector Add-on requires Contact Form 7 plugin to be installed "
 "and activated."
 msgstr ""
 
-#: google-sheet-connector.php:1216 google-sheet-connector.php:1217
-#: includes/class-gs-service.php:2384 includes/pages/gs-integration.php:173
+#: google-sheet-connector.php:1222 google-sheet-connector.php:1223
+#: includes/class-gs-service.php:2423 includes/pages/gs-integration.php:173
 msgid "Google Sheets"
 msgstr ""
 
-#: google-sheet-connector.php:1232
+#: google-sheet-connector.php:1238
 msgid "You are not allowed to access this page."
 msgstr ""
 
-#: google-sheet-connector.php:1472 includes/pages/gs-entries-dashboard.php:145
+#: google-sheet-connector.php:1255 includes/class-gs-service.php:182
+#: includes/class-gs-service.php:264 includes/class-gs-service.php:565
+#: includes/class-gs-service.php:1090 includes/class-gs-service.php:1149
+#: includes/class-gs-service.php:1345 includes/class-gs-service.php:1378
+#: includes/class-gs-service.php:1514 includes/class-gs-service.php:2340
+#: includes/class-gs-service.php:6226 includes/class-gs-service.php:6465
+#: includes/class-gs-service.php:6509 includes/class-gs-service.php:6631
+#: includes/class-gsc-error-logs.php:438
+msgid "Permission denied."
+msgstr ""
+
+#: google-sheet-connector.php:1481 includes/pages/gs-entries-dashboard.php:145
 msgid "ID"
 msgstr ""
 
-#: google-sheet-connector.php:1473 includes/class-gsc-error-logs.php:242
+#: google-sheet-connector.php:1482 includes/class-gsc-error-logs.php:241
 #: includes/pages/gs-entries-dashboard.php:146
 msgid "Date"
 msgstr ""
 
-#: google-sheet-connector.php:1474 includes/class-gs-service.php:1425
+#: google-sheet-connector.php:1483 includes/class-gs-service.php:1439
 #: includes/pages/multisheet-sheets-connection.php:173
 #: includes/pages/multisheet-sheets-connection.php:447
 msgid "Form Name"
 msgstr ""
 
-#: google-sheet-connector.php:1475
+#: google-sheet-connector.php:1484
 #: includes/pages/class-gs-cf7db-formEntryList.php:177
 #: includes/pages/gs-entries-dashboard.php:148
+#: includes/pages/gs-webhooks.php:97
 #: includes/pages/multisheet-sheets-connection.php:205
 msgid "Status"
 msgstr ""
 
-#: google-sheet-connector.php:1476
+#: google-sheet-connector.php:1485
 #: includes/pages/class-gs-cf7db-formEntryList.php:219
 #: includes/pages/gs-entries-dashboard.php:149
+#: includes/pages/gs-webhooks.php:98
 #: includes/pages/multisheet-sheets-connection.php:189
 msgid "Actions"
 msgstr ""
 
-#: google-sheet-connector.php:1477 includes/pages/gs-cf7db.php:545
+#: google-sheet-connector.php:1486 includes/pages/gs-cf7db.php:545
 #: includes/pages/gs-cf7db.php:550
 msgid "Loading…"
 msgstr ""
 
-#: google-sheet-connector.php:1478
+#: google-sheet-connector.php:1487
 msgid "Unable to load entries."
 msgstr ""
 
-#: google-sheet-connector.php:1479
+#: google-sheet-connector.php:1488
 msgid "Delete the selected entries? This cannot be undone."
 msgstr ""
 
-#: google-sheet-connector.php:1480
+#: google-sheet-connector.php:1489
 #: includes/pages/class-gs-cf7db-formEntryList.php:380
 msgid "Select All"
 msgstr ""
 
-#: google-sheet-connector.php:1927 includes/class-gs-service.php:3122
-#: includes/pages/dashboard.php:591
+#: google-sheet-connector.php:1936 includes/class-gs-service.php:3209
+#: includes/pages/dashboard.php:591 includes/pages/gs-webhooks.php:169
+#: includes/pages/gs-webhooks.php:340
 msgid "Upgrade to Pro"
 msgstr ""
 
-#: google-sheet-connector.php:1965
+#: google-sheet-connector.php:1974
 msgid "Contact Form 7 - GSheetConnector"
-msgstr ""
-
-#: includes/class-gs-service.php:182 includes/class-gs-service.php:264
-#: includes/class-gs-service.php:565 includes/class-gs-service.php:1090
-#: includes/class-gs-service.php:1149 includes/class-gs-service.php:6139
-#: includes/class-gs-service.php:6378 includes/class-gs-service.php:6422
-#: includes/class-gs-service.php:6544 includes/class-gsc-error-logs.php:439
-msgid "Permission denied."
 msgstr ""
 
 #: includes/class-gs-service.php:194
@@ -295,7 +301,7 @@ msgid "Invalid JSON: file is not a service_account type."
 msgstr ""
 
 #: includes/class-gs-service.php:1237 includes/class-gs-service.php:1313
-#: includes/class-gs-service.php:2197
+#: includes/class-gs-service.php:2232
 msgid "Permission denied"
 msgstr ""
 
@@ -303,212 +309,217 @@ msgstr ""
 msgid "Invalid JSON format"
 msgstr ""
 
-#: includes/class-gs-service.php:1426
+#: includes/class-gs-service.php:1353
+msgid "Invalid authentication method."
+msgstr ""
+
+#: includes/class-gs-service.php:1440
 #: includes/pages/multisheet-sheets-connection.php:105
 #: includes/pages/multisheet-sheets-connection.php:165
 #: includes/pages/multisheet-sheets-connection.php:423
 msgid "Feed Name"
 msgstr ""
 
-#: includes/class-gs-service.php:1427
+#: includes/class-gs-service.php:1441
 msgid "Sheet URL"
 msgstr ""
 
-#: includes/class-gs-service.php:1434
+#: includes/class-gs-service.php:1448
 msgid "No Contact Form 7 feeds found."
 msgstr ""
 
-#: includes/class-gs-service.php:1476
+#: includes/class-gs-service.php:1490
 msgid "Not connected"
 msgstr ""
 
-#: includes/class-gs-service.php:1587 includes/class-gs-service.php:3162
+#: includes/class-gs-service.php:1622 includes/class-gs-service.php:3249
 msgid "Authenticated Using Existing Method"
 msgstr ""
 
-#: includes/class-gs-service.php:1590
+#: includes/class-gs-service.php:1625
 msgid "Authenticated Using Service Account"
 msgstr ""
 
-#: includes/class-gs-service.php:1768
+#: includes/class-gs-service.php:1803
 msgid "Active plugins"
 msgstr ""
 
-#: includes/class-gs-service.php:1889
+#: includes/class-gs-service.php:1924
 msgid ".htaccess Rules"
 msgstr ""
 
-#: includes/class-gs-service.php:2030
+#: includes/class-gs-service.php:2065
 msgid "The main WordPress directory"
 msgstr ""
 
-#: includes/class-gs-service.php:2037
+#: includes/class-gs-service.php:2072
 msgid "The wp-content directory"
 msgstr ""
 
-#: includes/class-gs-service.php:2044
+#: includes/class-gs-service.php:2079
 msgid "The uploads directory"
 msgstr ""
 
-#: includes/class-gs-service.php:2051
+#: includes/class-gs-service.php:2086
 msgid "The plugins directory"
 msgstr ""
 
-#: includes/class-gs-service.php:2058
+#: includes/class-gs-service.php:2093
 msgid "The themes directory"
 msgstr ""
 
-#: includes/class-gs-service.php:2215
+#: includes/class-gs-service.php:2250
 msgid "Access code can't be blank."
 msgstr ""
 
-#: includes/class-gs-service.php:2251
+#: includes/class-gs-service.php:2286
 msgid ""
 "Google did not accept this authorization. Please click \"Sign in with "
 "Google\" and try connecting again. If the problem continues, check the Error "
 "Logs below for details."
 msgstr ""
 
-#: includes/class-gs-service.php:2317 includes/class-gs-service.php:2326
+#: includes/class-gs-service.php:2356 includes/class-gs-service.php:2365
 msgid "Filesystem access is unavailable on this site."
 msgstr ""
 
-#: includes/class-gs-service.php:2373
+#: includes/class-gs-service.php:2412
 #: includes/pages/google-sheet-settings.php:73
 msgid "Existing"
 msgstr ""
 
-#: includes/class-gs-service.php:2377
+#: includes/class-gs-service.php:2416
 #: includes/pages/google-sheet-settings.php:81
 msgid "Service"
 msgstr ""
 
-#: includes/class-gs-service.php:3102
+#: includes/class-gs-service.php:3189
 msgid "Automatic sheet configuration"
 msgstr ""
 
-#: includes/class-gs-service.php:3104
+#: includes/class-gs-service.php:3191
 msgid "Smart field mapping"
 msgstr ""
 
-#: includes/class-gs-service.php:3106
+#: includes/class-gs-service.php:3193
 msgid "Conditional logic support"
 msgstr ""
 
-#: includes/class-gs-service.php:3108
+#: includes/class-gs-service.php:3195
 msgid "Header and row customization"
 msgstr ""
 
-#: includes/class-gs-service.php:3110
+#: includes/class-gs-service.php:3197
 msgid "Advanced mail tags"
 msgstr ""
 
-#: includes/class-gs-service.php:3112
+#: includes/class-gs-service.php:3199
 msgid "Real-time submission sync"
 msgstr ""
 
-#: includes/class-gs-service.php:3114
+#: includes/class-gs-service.php:3201
 msgid "Spreadsheet download option"
 msgstr ""
 
-#: includes/class-gs-service.php:3179
+#: includes/class-gs-service.php:3266
 msgid "Service account"
 msgstr ""
 
-#: includes/class-gs-service.php:3201
+#: includes/class-gs-service.php:3288
 msgid "Existing Client / Secret Key (Auto Setup)."
 msgstr ""
 
-#: includes/class-gs-service.php:3232 includes/class-gs-service.php:3301
+#: includes/class-gs-service.php:3319 includes/class-gs-service.php:3388
 msgid "Google Sheets Setup Required"
 msgstr ""
 
-#: includes/class-gs-service.php:3234 includes/class-gs-service.php:3303
+#: includes/class-gs-service.php:3321 includes/class-gs-service.php:3390
 msgid "your selected Method is : "
 msgstr ""
 
-#: includes/class-gs-service.php:3236
+#: includes/class-gs-service.php:3323
 msgid ""
 "To start sending form entries to Google Sheets, please connect your Google "
 "account first."
 msgstr ""
 
-#: includes/class-gs-service.php:3240
+#: includes/class-gs-service.php:3327
 msgid "✔ Click on the Sign in with Google button"
 msgstr ""
 
-#: includes/class-gs-service.php:3242
+#: includes/class-gs-service.php:3329
 msgid "✔ Log in using your Google account"
 msgstr ""
 
-#: includes/class-gs-service.php:3244
+#: includes/class-gs-service.php:3331
 msgid "✔ Select the Google account where your Sheets are stored"
 msgstr ""
 
-#: includes/class-gs-service.php:3246
+#: includes/class-gs-service.php:3333
 msgid "✔ Grant access to: Google Drive & Google Sheets"
 msgstr ""
 
-#: includes/class-gs-service.php:3248
+#: includes/class-gs-service.php:3335
 msgid "✔ Save the authentication code if prompted"
 msgstr ""
 
-#: includes/class-gs-service.php:3254 includes/class-gs-service.php:3327
+#: includes/class-gs-service.php:3341 includes/class-gs-service.php:3414
 msgid "Go to Integration Setup"
 msgstr ""
 
-#: includes/class-gs-service.php:3272
+#: includes/class-gs-service.php:3359
 msgid "Service Account (Recommended)."
 msgstr ""
 
-#: includes/class-gs-service.php:3305
+#: includes/class-gs-service.php:3392
 msgid "To connect Google Sheets using Service Account:"
 msgstr ""
 
-#: includes/class-gs-service.php:3309
+#: includes/class-gs-service.php:3396
 msgid "✔ Go to Google Cloud Console"
 msgstr ""
 
-#: includes/class-gs-service.php:3311
+#: includes/class-gs-service.php:3398
 msgid "✔ Create or select a project"
 msgstr ""
 
-#: includes/class-gs-service.php:3313
+#: includes/class-gs-service.php:3400
 msgid "✔ Enable Google Sheets & Drive APIs"
 msgstr ""
 
-#: includes/class-gs-service.php:3315
+#: includes/class-gs-service.php:3402
 msgid "✔ Create a Service Account"
 msgstr ""
 
-#: includes/class-gs-service.php:3317
+#: includes/class-gs-service.php:3404
 msgid "✔ Generate and download the JSON key"
 msgstr ""
 
-#: includes/class-gs-service.php:3319
+#: includes/class-gs-service.php:3406
 msgid "✔ Upload the JSON file here"
 msgstr ""
 
-#: includes/class-gs-service.php:3321
+#: includes/class-gs-service.php:3408
 msgid "✔ Share your Google Sheet with the Service Account email"
 msgstr ""
 
-#: includes/class-gs-service.php:3432
+#: includes/class-gs-service.php:3519
 msgid "Single Sheet Connection"
 msgstr ""
 
-#: includes/class-gs-service.php:3442
+#: includes/class-gs-service.php:3529
 msgid "Multi Sheet Connection"
 msgstr ""
 
-#: includes/class-gs-service.php:3444 includes/class-gs-service.php:4172
-#: includes/class-gs-service.php:4238 includes/class-gs-service.php:4308
-#: includes/class-gs-service.php:4454
+#: includes/class-gs-service.php:3531 includes/class-gs-service.php:4259
+#: includes/class-gs-service.php:4325 includes/class-gs-service.php:4395
+#: includes/class-gs-service.php:4541
 #: includes/pages/extensions/extensions.php:506
 #: includes/pages/extensions/extensions.php:663
 #: includes/pages/extensions/extensions.php:707
 #: includes/pages/extensions/extensions.php:858
-#: includes/pages/gs-field-list.php:8
+#: includes/pages/gs-field-list.php:8 includes/pages/gs-webhooks.php:268
+#: includes/pages/gs-webhooks.php:288
 #: includes/pages/multisheet-sheets-connection.php:35
 #: includes/pages/multisheet-sheets-connection.php:368
 #: includes/pages/multisheet-sheets-connection.php:519
@@ -519,292 +530,294 @@ msgstr ""
 msgid "Pro"
 msgstr ""
 
-#: includes/class-gs-service.php:3459 includes/pages/dashboard.php:57
+#: includes/class-gs-service.php:3546 includes/pages/dashboard.php:57
 #: includes/pages/gs-integration.php:105
 msgid "Google Account Connection"
 msgstr ""
 
 #. translators: %s: email address of the connected Google account.
-#: includes/class-gs-service.php:3478 includes/pages/dashboard.php:75
+#: includes/class-gs-service.php:3565 includes/pages/dashboard.php:75
 #: includes/pages/gs-integration.php:269
 #, php-format
 msgid "Connected Email Account: %s"
 msgstr ""
 
-#: includes/class-gs-service.php:3496 includes/pages/dashboard.php:93
+#: includes/class-gs-service.php:3583 includes/pages/dashboard.php:93
 msgid " Connected"
 msgstr ""
 
-#: includes/class-gs-service.php:3515
+#: includes/class-gs-service.php:3602
 msgid "Manual Google Sheets Configuration"
 msgstr ""
 
-#: includes/class-gs-service.php:3519
+#: includes/class-gs-service.php:3606
 msgid "Connect your Google Sheet by entering the required sheet information."
 msgstr ""
 
-#: includes/class-gs-service.php:3527 includes/class-gs-service.php:4184
+#: includes/class-gs-service.php:3614 includes/class-gs-service.php:4271
 #: includes/pages/multisheet-sheets-connection.php:631
 msgid "Google Spreadsheet Name"
 msgstr ""
 
-#: includes/class-gs-service.php:3531
+#: includes/class-gs-service.php:3618
 #: includes/pages/multisheet-sheets-connection.php:852
 msgid ""
 "Enter the exact name of your Google Spreadsheet (as shown in Google Sheets)."
 msgstr ""
 
-#: includes/class-gs-service.php:3547 includes/class-gs-service.php:3579
-#: includes/class-gs-service.php:3613 includes/class-gs-service.php:3647
+#: includes/class-gs-service.php:3634 includes/class-gs-service.php:3666
+#: includes/class-gs-service.php:3700 includes/class-gs-service.php:3734
+#: includes/pages/gs-webhooks.php:71 includes/pages/gs-webhooks.php:250
+#: includes/pages/gs-webhooks.php:256
 #: includes/pages/multisheet-sheets-connection.php:117
 #: includes/pages/multisheet-sheets-connection.php:659
 #: includes/pages/multisheet-sheets-connection.php:699
 msgid "Please fill out this field"
 msgstr ""
 
-#: includes/class-gs-service.php:3559
+#: includes/class-gs-service.php:3646
 msgid "Google Spreadsheet ID"
 msgstr ""
 
-#: includes/class-gs-service.php:3563
+#: includes/class-gs-service.php:3650
 msgid "Paste the Spreadsheet ID from your Google Sheet URL. (Example: "
 msgstr ""
 
-#: includes/class-gs-service.php:3593 includes/class-gs-service.php:4210
+#: includes/class-gs-service.php:3680 includes/class-gs-service.php:4297
 #: includes/pages/multisheet-sheets-connection.php:681
 msgid "Google Spreadsheet Tab Name"
 msgstr ""
 
-#: includes/class-gs-service.php:3597
+#: includes/class-gs-service.php:3684
 #: includes/pages/multisheet-sheets-connection.php:960
 msgid ""
 "Enter the exact sheet tab name (e.g., Sheet1) from the bottom of your Google "
 "Spreadsheet."
 msgstr ""
 
-#: includes/class-gs-service.php:3625
+#: includes/class-gs-service.php:3712
 msgid "Google Spreadsheet Tab ID"
 msgstr ""
 
-#: includes/class-gs-service.php:3629
+#: includes/class-gs-service.php:3716
 #: includes/pages/multisheet-sheets-connection.php:1014
 msgid "Get the Tab ID from your sheet URL after gid=."
 msgstr ""
 
-#: includes/class-gs-service.php:3668
+#: includes/class-gs-service.php:3755
 msgid "View Spreadsheet"
 msgstr ""
 
-#: includes/class-gs-service.php:3761
+#: includes/class-gs-service.php:3848
 msgid "Google Sheets Connection"
 msgstr ""
 
-#: includes/class-gs-service.php:3773
+#: includes/class-gs-service.php:3860
 msgid ""
 "Your Google Spreadsheet is securely connected and ready to receive form "
 "submissions in real time."
 msgstr ""
 
-#: includes/class-gs-service.php:3791
+#: includes/class-gs-service.php:3878
 msgid "Connected Successfully"
 msgstr ""
 
-#: includes/class-gs-service.php:3805
+#: includes/class-gs-service.php:3892
 msgid "Green status means the spreadsheet access is configured correctly."
 msgstr ""
 
-#: includes/class-gs-service.php:3811
+#: includes/class-gs-service.php:3898
 msgid "Red status means permission is missing. Please grant editor access."
 msgstr ""
 
-#: includes/class-gs-service.php:3829
+#: includes/class-gs-service.php:3916
 msgid "Sharing Required"
 msgstr ""
 
-#: includes/class-gs-service.php:3837
+#: includes/class-gs-service.php:3924
 msgid ""
 "Please share your Google Spreadsheet with the following service account to "
 "enable automatic syncing."
 msgstr ""
 
-#: includes/class-gs-service.php:3845
+#: includes/class-gs-service.php:3932
 msgid ""
 "After sharing the spreadsheet, refresh the page to view the updated sharing "
 "status."
 msgstr ""
 
-#: includes/class-gs-service.php:3869
+#: includes/class-gs-service.php:3956
 msgid "Copy"
 msgstr ""
 
-#: includes/class-gs-service.php:3877
+#: includes/class-gs-service.php:3964
 msgid "Copied successfully!"
 msgstr ""
 
-#: includes/class-gs-service.php:3889
+#: includes/class-gs-service.php:3976
 msgid "Green email indicates the spreadsheet is shared successfully."
 msgstr ""
 
-#: includes/class-gs-service.php:3895
+#: includes/class-gs-service.php:3982
 msgid "Red email indicates access is missing. Please grant permission."
 msgstr ""
 
-#: includes/class-gs-service.php:3933
+#: includes/class-gs-service.php:4020
 msgid "Unlock Advanced Features with Form Feeds"
 msgstr ""
 
-#: includes/class-gs-service.php:3941 includes/pages/gs-role-settings.php:21
+#: includes/class-gs-service.php:4028 includes/pages/gs-role-settings.php:21
 msgid "Advanced options are available in PRO"
 msgstr ""
 
-#: includes/class-gs-service.php:3949
+#: includes/class-gs-service.php:4036
 msgid "Get Advanced Features"
 msgstr ""
 
-#: includes/class-gs-service.php:3985 includes/class-gs-service.php:4170
+#: includes/class-gs-service.php:4072 includes/class-gs-service.php:4257
 #: includes/pages/multisheet-sheets-connection.php:590
 msgid "Automatic Google Sheets Configuration"
 msgstr ""
 
-#: includes/class-gs-service.php:3997
+#: includes/class-gs-service.php:4084
 msgid "Auto fetch Google Sheets list"
 msgstr ""
 
-#: includes/class-gs-service.php:3999
+#: includes/class-gs-service.php:4086
 msgid "Auto detect sheet tabs"
 msgstr ""
 
-#: includes/class-gs-service.php:4001
+#: includes/class-gs-service.php:4088
 msgid "One-click configuration"
 msgstr ""
 
-#: includes/class-gs-service.php:4003
+#: includes/class-gs-service.php:4090
 msgid "Real-time entry sync"
 msgstr ""
 
-#: includes/class-gs-service.php:4019
+#: includes/class-gs-service.php:4106
 #: includes/pages/multisheet-sheets-connection.php:1082
 msgid "Select Fields to Sync"
 msgstr ""
 
-#: includes/class-gs-service.php:4031
+#: includes/class-gs-service.php:4118
 msgid "Drag & drop field reordering"
 msgstr ""
 
-#: includes/class-gs-service.php:4033
+#: includes/class-gs-service.php:4120
 msgid "Rename column headers"
 msgstr ""
 
-#: includes/class-gs-service.php:4035
+#: includes/class-gs-service.php:4122
 msgid "Select specific fields to sync"
 msgstr ""
 
-#: includes/class-gs-service.php:4051 includes/class-gs-service.php:4306
-#: includes/class-gs-service.php:5975
+#: includes/class-gs-service.php:4138 includes/class-gs-service.php:4393
+#: includes/class-gs-service.php:6062
 #: includes/pages/multisheet-sheets-connection.php:1209
 msgid "Conditional Logic"
 msgstr ""
 
-#: includes/class-gs-service.php:4063
+#: includes/class-gs-service.php:4150
 msgid "Apply rules based on form values"
 msgstr ""
 
-#: includes/class-gs-service.php:4065
+#: includes/class-gs-service.php:4152
 msgid "Sync data only when conditions match"
 msgstr ""
 
-#: includes/class-gs-service.php:4067
+#: includes/class-gs-service.php:4154
 msgid "Filter unwanted or incomplete entries"
 msgstr ""
 
-#: includes/class-gs-service.php:4069
+#: includes/class-gs-service.php:4156
 msgid "Create dynamic workflows automatically"
 msgstr ""
 
-#: includes/class-gs-service.php:4071
+#: includes/class-gs-service.php:4158
 msgid "Map data conditionally to sheet columns"
 msgstr ""
 
-#: includes/class-gs-service.php:4073
+#: includes/class-gs-service.php:4160
 msgid "Support multiple conditions (AND / OR)"
 msgstr ""
 
-#: includes/class-gs-service.php:4075
+#: includes/class-gs-service.php:4162
 msgid "Improve accuracy and reduce extra data"
 msgstr ""
 
-#: includes/class-gs-service.php:4091 includes/class-gs-service.php:4454
+#: includes/class-gs-service.php:4178 includes/class-gs-service.php:4541
 #: includes/pages/multisheet-sheets-connection.php:1440
 msgid "Header Settings"
 msgstr ""
 
-#: includes/class-gs-service.php:4103
+#: includes/class-gs-service.php:4190
 msgid "Freeze header row"
 msgstr ""
 
-#: includes/class-gs-service.php:4105
+#: includes/class-gs-service.php:4192
 msgid "Custom font styling"
 msgstr ""
 
-#: includes/class-gs-service.php:4107
+#: includes/class-gs-service.php:4194
 msgid "Header & row color control"
 msgstr ""
 
-#: includes/class-gs-service.php:4109
+#: includes/class-gs-service.php:4196
 msgid "Sort by any column"
 msgstr ""
 
-#: includes/class-gs-service.php:4111
+#: includes/class-gs-service.php:4198
 msgid "Download spreadsheet as file"
 msgstr ""
 
-#: includes/class-gs-service.php:4126
+#: includes/class-gs-service.php:4213
 msgid "Show Features ▼"
 msgstr ""
 
-#: includes/class-gs-service.php:4134
+#: includes/class-gs-service.php:4221
 msgid "Hide Features ▲"
 msgstr ""
 
-#: includes/class-gs-service.php:4176
+#: includes/class-gs-service.php:4263
 msgid ""
 "Automatic configure your Google Sheet and start syncing form submissions in "
 "real time."
 msgstr ""
 
-#: includes/class-gs-service.php:4190 includes/class-gs-service.php:4216
+#: includes/class-gs-service.php:4277 includes/class-gs-service.php:4303
 #: includes/pages/multisheet-sheets-connection.php:647
 msgid "Select"
 msgstr ""
 
-#: includes/class-gs-service.php:4194
+#: includes/class-gs-service.php:4281
 msgid "Create New"
 msgstr ""
 
-#: includes/class-gs-service.php:4240
+#: includes/class-gs-service.php:4327
 #: includes/pages/multisheet-sheets-connection.php:1099
 msgid ""
 "Enable the fields you want to send to Google Sheets and rename columns if "
 "needed."
 msgstr ""
 
-#: includes/class-gs-service.php:4250
+#: includes/class-gs-service.php:4337
 #: includes/pages/multisheet-sheets-connection.php:1123
 msgid "Field List"
 msgstr ""
 
-#: includes/class-gs-service.php:4258
+#: includes/class-gs-service.php:4345
 #: includes/pages/class-gs-cf7db-formEntryDetails.php:205
 #: includes/pages/multisheet-sheets-connection.php:1139
 msgid "Special Mail Tags"
 msgstr ""
 
-#: includes/class-gs-service.php:4264
+#: includes/class-gs-service.php:4351
 #: includes/pages/multisheet-sheets-connection.php:1155
 msgid "Custom Mail Tags"
 msgstr ""
 
-#: includes/class-gs-service.php:4314
+#: includes/class-gs-service.php:4401
 #: includes/pages/multisheet-sheets-connection.php:1224
 msgid ""
 "Control how and when your form data is sent to Google Sheets using powerful "
@@ -812,261 +825,261 @@ msgid ""
 "user input."
 msgstr ""
 
-#: includes/class-gs-service.php:4338
+#: includes/class-gs-service.php:4425
 #: includes/pages/multisheet-sheets-connection.php:1248
 msgid "Process this feed if"
 msgstr ""
 
-#: includes/class-gs-service.php:4342
+#: includes/class-gs-service.php:4429
 #: includes/pages/extensions/extensions.php:785 includes/pages/gs-cf7db.php:367
 #: includes/pages/multisheet-sheets-connection.php:1262
 msgid "All"
 msgstr ""
 
-#: includes/class-gs-service.php:4344
+#: includes/class-gs-service.php:4431
 #: includes/pages/multisheet-sheets-connection.php:1270
 msgid "Any"
 msgstr ""
 
-#: includes/class-gs-service.php:4348
+#: includes/class-gs-service.php:4435
 #: includes/pages/multisheet-sheets-connection.php:1280
 msgid "of the following match:"
 msgstr ""
 
-#: includes/class-gs-service.php:4360
+#: includes/class-gs-service.php:4447
 #: includes/pages/multisheet-sheets-connection.php:1302
 msgid "your-name"
 msgstr ""
 
-#: includes/class-gs-service.php:4362
+#: includes/class-gs-service.php:4449
 #: includes/pages/multisheet-sheets-connection.php:1310
 msgid "your-email"
 msgstr ""
 
-#: includes/class-gs-service.php:4364
+#: includes/class-gs-service.php:4451
 #: includes/pages/multisheet-sheets-connection.php:1318
 msgid "your-subject"
 msgstr ""
 
-#: includes/class-gs-service.php:4366
+#: includes/class-gs-service.php:4453
 #: includes/pages/multisheet-sheets-connection.php:1326
 msgid "your-message"
 msgstr ""
 
-#: includes/class-gs-service.php:4374
+#: includes/class-gs-service.php:4461
 #: includes/pages/multisheet-sheets-connection.php:1344
 msgid "is"
 msgstr ""
 
-#: includes/class-gs-service.php:4376
+#: includes/class-gs-service.php:4463
 #: includes/pages/multisheet-sheets-connection.php:1350
 msgid "is not"
 msgstr ""
 
-#: includes/class-gs-service.php:4378
+#: includes/class-gs-service.php:4465
 #: includes/pages/multisheet-sheets-connection.php:1356
 msgid "greater than"
 msgstr ""
 
-#: includes/class-gs-service.php:4380
+#: includes/class-gs-service.php:4467
 #: includes/pages/multisheet-sheets-connection.php:1362
 msgid "less than"
 msgstr ""
 
-#: includes/class-gs-service.php:4382
+#: includes/class-gs-service.php:4469
 #: includes/pages/multisheet-sheets-connection.php:1368
 msgid "contains"
 msgstr ""
 
-#: includes/class-gs-service.php:4384
+#: includes/class-gs-service.php:4471
 #: includes/pages/multisheet-sheets-connection.php:1374
 msgid "starts with"
 msgstr ""
 
-#: includes/class-gs-service.php:4386
+#: includes/class-gs-service.php:4473
 #: includes/pages/multisheet-sheets-connection.php:1380
 msgid "ends with"
 msgstr ""
 
-#: includes/class-gs-service.php:4456
+#: includes/class-gs-service.php:4543
 #: includes/pages/multisheet-sheets-connection.php:1442
 msgid ""
 "Customize the appearance and behavior of your sheet headers and rows for "
 "better readability and organization."
 msgstr ""
 
-#: includes/class-gs-service.php:4464
+#: includes/class-gs-service.php:4551
 #: includes/pages/multisheet-sheets-connection.php:1450
 msgid "Header Behavior"
 msgstr ""
 
-#: includes/class-gs-service.php:4470
+#: includes/class-gs-service.php:4557
 #: includes/pages/multisheet-sheets-connection.php:1456
 msgid "Freeze Header"
 msgstr ""
 
-#: includes/class-gs-service.php:4490
+#: includes/class-gs-service.php:4577
 #: includes/pages/multisheet-sheets-connection.php:1476
 msgid "Sheet Sorting"
 msgstr ""
 
-#: includes/class-gs-service.php:4512
+#: includes/class-gs-service.php:4599
 #: includes/pages/multisheet-sheets-connection.php:1498
 msgid "Sort Column"
 msgstr ""
 
-#: includes/class-gs-service.php:4524
+#: includes/class-gs-service.php:4611
 #: includes/pages/multisheet-sheets-connection.php:1510
 msgid "Sort Order"
 msgstr ""
 
-#: includes/class-gs-service.php:4528
+#: includes/class-gs-service.php:4615
 #: includes/pages/multisheet-sheets-connection.php:1514
 msgid "Ascending"
 msgstr ""
 
-#: includes/class-gs-service.php:4530
+#: includes/class-gs-service.php:4617
 #: includes/pages/multisheet-sheets-connection.php:1516
 msgid "Descending"
 msgstr ""
 
-#: includes/class-gs-service.php:4544
+#: includes/class-gs-service.php:4631
 #: includes/pages/multisheet-sheets-connection.php:1530
 msgid "Header Style"
 msgstr ""
 
-#: includes/class-gs-service.php:4552
+#: includes/class-gs-service.php:4639
 #: includes/pages/multisheet-sheets-connection.php:1538
 msgid "Header Appearance"
 msgstr ""
 
-#: includes/class-gs-service.php:4572 includes/class-gs-service.php:4770
+#: includes/class-gs-service.php:4659 includes/class-gs-service.php:4857
 #: includes/pages/multisheet-sheets-connection.php:1558
 #: includes/pages/multisheet-sheets-connection.php:1756
 msgid "Font Style"
 msgstr ""
 
-#: includes/class-gs-service.php:4578 includes/class-gs-service.php:4776
+#: includes/class-gs-service.php:4665 includes/class-gs-service.php:4863
 #: includes/pages/multisheet-sheets-connection.php:1564
 #: includes/pages/multisheet-sheets-connection.php:1762
 msgid "Normal"
 msgstr ""
 
-#: includes/class-gs-service.php:4582 includes/class-gs-service.php:4782
+#: includes/class-gs-service.php:4669 includes/class-gs-service.php:4869
 #: includes/pages/multisheet-sheets-connection.php:1568
 #: includes/pages/multisheet-sheets-connection.php:1768
 msgid "Italic"
 msgstr ""
 
-#: includes/class-gs-service.php:4584 includes/class-gs-service.php:4788
+#: includes/class-gs-service.php:4671 includes/class-gs-service.php:4875
 #: includes/pages/multisheet-sheets-connection.php:1570
 #: includes/pages/multisheet-sheets-connection.php:1774
 msgid "Bold"
 msgstr ""
 
-#: includes/class-gs-service.php:4594 includes/class-gs-service.php:4802
+#: includes/class-gs-service.php:4681 includes/class-gs-service.php:4889
 #: includes/pages/multisheet-sheets-connection.php:1580
 #: includes/pages/multisheet-sheets-connection.php:1788
 msgid "Font Size"
 msgstr ""
 
-#: includes/class-gs-service.php:4602 includes/class-gs-service.php:4810
+#: includes/class-gs-service.php:4689 includes/class-gs-service.php:4897
 #: includes/pages/multisheet-sheets-connection.php:1588
 #: includes/pages/multisheet-sheets-connection.php:1796
 msgid "Select size"
 msgstr ""
 
-#: includes/class-gs-service.php:4604 includes/class-gs-service.php:4812
+#: includes/class-gs-service.php:4691 includes/class-gs-service.php:4899
 #: includes/pages/multisheet-sheets-connection.php:1590
 #: includes/pages/multisheet-sheets-connection.php:1798
 msgid "11"
 msgstr ""
 
-#: includes/class-gs-service.php:4606 includes/class-gs-service.php:4814
+#: includes/class-gs-service.php:4693 includes/class-gs-service.php:4901
 #: includes/pages/multisheet-sheets-connection.php:1592
 #: includes/pages/multisheet-sheets-connection.php:1800
 msgid "12"
 msgstr ""
 
-#: includes/class-gs-service.php:4608 includes/class-gs-service.php:4816
+#: includes/class-gs-service.php:4695 includes/class-gs-service.php:4903
 #: includes/pages/multisheet-sheets-connection.php:1594
 #: includes/pages/multisheet-sheets-connection.php:1802
 msgid "13"
 msgstr ""
 
-#: includes/class-gs-service.php:4610 includes/class-gs-service.php:4818
+#: includes/class-gs-service.php:4697 includes/class-gs-service.php:4905
 #: includes/pages/multisheet-sheets-connection.php:1596
 #: includes/pages/multisheet-sheets-connection.php:1804
 msgid "14"
 msgstr ""
 
-#: includes/class-gs-service.php:4612 includes/class-gs-service.php:4820
+#: includes/class-gs-service.php:4699 includes/class-gs-service.php:4907
 #: includes/pages/multisheet-sheets-connection.php:1598
 #: includes/pages/multisheet-sheets-connection.php:1806
 msgid "15"
 msgstr ""
 
-#: includes/class-gs-service.php:4624 includes/class-gs-service.php:4836
+#: includes/class-gs-service.php:4711 includes/class-gs-service.php:4923
 #: includes/pages/multisheet-sheets-connection.php:1610
 #: includes/pages/multisheet-sheets-connection.php:1822
 msgid "Font Color"
 msgstr ""
 
-#: includes/class-gs-service.php:4648
+#: includes/class-gs-service.php:4735
 #: includes/pages/multisheet-sheets-connection.php:1634
 msgid "Row Style"
 msgstr ""
 
-#: includes/class-gs-service.php:4654
+#: includes/class-gs-service.php:4741
 #: includes/pages/multisheet-sheets-connection.php:1640
 msgid "Color Appearance"
 msgstr ""
 
-#: includes/class-gs-service.php:4682
+#: includes/class-gs-service.php:4769
 #: includes/pages/multisheet-sheets-connection.php:1668
 msgid "Header Background"
 msgstr ""
 
-#: includes/class-gs-service.php:4694
+#: includes/class-gs-service.php:4781
 #: includes/pages/multisheet-sheets-connection.php:1680
 msgid "Odd Row Color"
 msgstr ""
 
-#: includes/class-gs-service.php:4714
+#: includes/class-gs-service.php:4801
 #: includes/pages/multisheet-sheets-connection.php:1700
 msgid "Even Row Color"
 msgstr ""
 
-#: includes/class-gs-service.php:4746
+#: includes/class-gs-service.php:4833
 #: includes/pages/multisheet-sheets-connection.php:1732
 msgid "Row Appearance"
 msgstr ""
 
-#: includes/class-gs-service.php:4866
+#: includes/class-gs-service.php:4953
 #: includes/pages/multisheet-sheets-connection.php:1852
 msgid "Spreadsheet Download"
 msgstr ""
 
-#: includes/class-gs-service.php:4884
+#: includes/class-gs-service.php:4971
 #: includes/pages/multisheet-sheets-connection.php:1870
 msgid "Download"
 msgstr ""
 
-#: includes/class-gs-service.php:5528
+#: includes/class-gs-service.php:5615
 msgid "No special mail tags available."
 msgstr ""
 
-#: includes/class-gs-service.php:5791
+#: includes/class-gs-service.php:5878
 msgid ""
 "Map special mail tags with custom header name and save automatically to "
 "google sheet. "
 msgstr ""
 
-#: includes/class-gs-service.php:5939
+#: includes/class-gs-service.php:6026
 msgid "No custom mail tags available."
 msgstr ""
 
-#: includes/class-gs-service.php:5987
+#: includes/class-gs-service.php:6074
 msgid ""
 "The Enable Conditional Logic option in the field settings allows you to "
 "create rules to dynamically display or hide the submission to Google Sheet "
@@ -1074,18 +1087,18 @@ msgid ""
 msgstr ""
 
 #. translators: %d: form ID
-#: includes/class-gs-service.php:6204
+#: includes/class-gs-service.php:6291
 #: includes/pages/gs-entries-dashboard.php:83
 #, php-format
 msgid "Form #%d"
 msgstr ""
 
-#: includes/class-gs-service.php:6247
+#: includes/class-gs-service.php:6334
 #: includes/pages/class-gs-cf7db-formEntryList.php:407
 msgid "No entries match the selected filters."
 msgstr ""
 
-#: includes/class-gs-service.php:6260 includes/class-gs-service.php:6303
+#: includes/class-gs-service.php:6347 includes/class-gs-service.php:6390
 #: includes/pages/class-gs-cf7db-formEntryList.php:274
 #: includes/pages/class-gs-cf7db-formEntryList.php:472
 #: includes/pages/dashboard.php:489 includes/pages/dashboard.php:539
@@ -1094,7 +1107,7 @@ msgstr ""
 msgid "Read"
 msgstr ""
 
-#: includes/class-gs-service.php:6260 includes/class-gs-service.php:6304
+#: includes/class-gs-service.php:6347 includes/class-gs-service.php:6391
 #: includes/pages/class-gs-cf7db-formEntryList.php:275
 #: includes/pages/class-gs-cf7db-formEntryList.php:474
 #: includes/pages/dashboard.php:479 includes/pages/dashboard.php:540
@@ -1103,53 +1116,54 @@ msgstr ""
 msgid "Unread"
 msgstr ""
 
-#: includes/class-gs-service.php:6278
+#: includes/class-gs-service.php:6365
 #: includes/pages/class-gs-cf7db-formEntryList.php:338
 #: includes/pages/gs-entries-dashboard.php:176
 msgid "View"
 msgstr ""
 
-#: includes/class-gs-service.php:6279
+#: includes/class-gs-service.php:6366
 #: includes/pages/class-gs-cf7db-formEntryList.php:341
 msgid "Send To SpreadSheet"
 msgstr ""
 
-#: includes/class-gs-service.php:6300
+#: includes/class-gs-service.php:6387
 #: includes/pages/class-gs-cf7db-formEntryList.php:1013
 msgid "Select bulk action"
 msgstr ""
 
-#: includes/class-gs-service.php:6302
+#: includes/class-gs-service.php:6389
 #: includes/pages/class-gs-cf7db-formEntryList.php:1021
 msgid "Bulk Actions"
 msgstr ""
 
-#: includes/class-gs-service.php:6305
+#: includes/class-gs-service.php:6392
 #: includes/pages/class-gs-cf7db-formEntryList.php:476
+#: includes/pages/gs-webhooks.php:138 includes/pages/gs-webhooks.php:182
 msgid "Delete"
 msgstr ""
 
-#: includes/class-gs-service.php:6306
+#: includes/class-gs-service.php:6393
 #: includes/pages/class-gs-cf7db-formEntryList.php:479
 msgid "Spread Sheet"
 msgstr ""
 
-#: includes/class-gs-service.php:6308
+#: includes/class-gs-service.php:6395
 #: includes/pages/class-gs-cf7db-formEntryList.php:1052
 msgid "Apply"
 msgstr ""
 
-#: includes/class-gs-service.php:6309
+#: includes/class-gs-service.php:6396
 #: includes/pages/class-gs-cf7db-formEntryList.php:1068
 msgid "Export CSV"
 msgstr ""
 
-#: includes/class-gs-service.php:6328
+#: includes/class-gs-service.php:6415
 #: includes/pages/class-gs-cf7db-formEntryList.php:1094
 msgid "Want to send entries to Google Sheets?"
 msgstr ""
 
-#: includes/class-gs-service.php:6329
+#: includes/class-gs-service.php:6416
 #: includes/pages/class-gs-cf7db-formEntryList.php:1098
 msgid ""
 "Export and sync your form submissions directly to Google Sheets to easily "
@@ -1157,7 +1171,7 @@ msgid ""
 "simplify your workflow and access your entries anytime."
 msgstr ""
 
-#: includes/class-gs-service.php:6331 includes/class-gs-service.php:6347
+#: includes/class-gs-service.php:6418 includes/class-gs-service.php:6434
 #: includes/pages/class-gs-cf7db-formEntryList.php:1104
 #: includes/pages/class-gs-cf7db-formEntryList.php:1141
 #: includes/pages/gs-beta-version.php:82 includes/pages/gs-integration.php:1073
@@ -1166,27 +1180,27 @@ msgstr ""
 msgid "Upgrade to Unlock"
 msgstr ""
 
-#: includes/class-gs-service.php:6344
+#: includes/class-gs-service.php:6431
 #: includes/pages/class-gs-cf7db-formEntryList.php:1131
 msgid "Want to download your form entries?"
 msgstr ""
 
-#: includes/class-gs-service.php:6345
+#: includes/class-gs-service.php:6432
 #: includes/pages/class-gs-cf7db-formEntryList.php:1135
 msgid ""
 "Export your form entries as a CSV file and use them in Sheets. You can sort, "
 "filter, and manage everything more easily."
 msgstr ""
 
-#: includes/class-gs-service.php:6434
+#: includes/class-gs-service.php:6521
 msgid "This view requires a specific form."
 msgstr ""
 
-#: includes/class-gs-service.php:6553
+#: includes/class-gs-service.php:6640
 msgid "Invalid bulk action."
 msgstr ""
 
-#: includes/class-gs-service.php:6558
+#: includes/class-gs-service.php:6645
 msgid "No entries selected."
 msgstr ""
 
@@ -1194,53 +1208,53 @@ msgstr ""
 msgid "There’s something wrong with your code…"
 msgstr ""
 
-#: includes/class-gsc-error-logs.php:204
+#: includes/class-gsc-error-logs.php:203
 msgid "Error Log"
 msgstr ""
 
-#: includes/class-gsc-error-logs.php:206
+#: includes/class-gsc-error-logs.php:205
 msgid ""
 "Error logs are saved in the database. Please clear them regularly to avoid "
 "increasing the database size."
 msgstr ""
 
-#: includes/class-gsc-error-logs.php:211
+#: includes/class-gsc-error-logs.php:210
 #: includes/pages/gs-integrate-info.php:69
 msgid "Clear Logs"
 msgstr ""
 
-#: includes/class-gsc-error-logs.php:226
+#: includes/class-gsc-error-logs.php:225
 #: includes/pages/gs-integrate-info.php:73
 msgid "Download CSV"
 msgstr ""
 
-#: includes/class-gsc-error-logs.php:230
+#: includes/class-gsc-error-logs.php:229
 #: includes/pages/gs-integrate-info.php:77
 msgid "Copy Logs"
 msgstr ""
 
-#: includes/class-gsc-error-logs.php:243
+#: includes/class-gsc-error-logs.php:242
 msgid "Error ID"
 msgstr ""
 
-#: includes/class-gsc-error-logs.php:244
+#: includes/class-gsc-error-logs.php:243
 msgid "Code"
 msgstr ""
 
-#: includes/class-gsc-error-logs.php:245
+#: includes/class-gsc-error-logs.php:244
 msgid "Message"
 msgstr ""
 
-#: includes/class-gsc-error-logs.php:246
+#: includes/class-gsc-error-logs.php:245
 msgid "Details"
 msgstr ""
 
-#: includes/class-gsc-error-logs.php:299
+#: includes/class-gsc-error-logs.php:298
 msgid "No error logs found."
 msgstr ""
 
 #. translators: %s: number of log entries.
-#: includes/class-gsc-error-logs.php:313
+#: includes/class-gsc-error-logs.php:312
 #, php-format
 msgid "%s item"
 msgid_plural "%s items"
@@ -1254,7 +1268,7 @@ msgstr ""
 #. Plugin Name of the plugin/theme
 #: includes/pages/admin-footer.php:22
 #: includes/pages/extensions/extensions.php:169
-#: includes/pages/google-sheet-settings.php:356
+#: includes/pages/google-sheet-settings.php:355
 msgid "CF7 Google Sheet Connector"
 msgstr ""
 
@@ -1492,15 +1506,15 @@ msgstr ""
 msgid "12 plugins available"
 msgstr ""
 
-#: includes/pages/dashboard.php:315 includes/pages/gs-cf7-sheet-setting.php:70
+#: includes/pages/dashboard.php:315 includes/pages/gs-cf7-sheet-setting.php:74
 msgid "Need more support? We're here to help."
 msgstr ""
 
-#: includes/pages/dashboard.php:318 includes/pages/gs-cf7-sheet-setting.php:73
+#: includes/pages/dashboard.php:318 includes/pages/gs-cf7-sheet-setting.php:77
 msgid "Submit a Support Ticket"
 msgstr ""
 
-#: includes/pages/dashboard.php:338 includes/pages/gs-cf7-sheet-setting.php:93
+#: includes/pages/dashboard.php:338 includes/pages/gs-cf7-sheet-setting.php:97
 msgid "Our fast and friendly support team is always happy to help!"
 msgstr ""
 
@@ -1565,95 +1579,95 @@ msgid ""
 msgstr ""
 
 #: includes/pages/dashboard.php:564
-#: includes/pages/google-sheet-settings.php:487
+#: includes/pages/google-sheet-settings.php:486
 msgid "Google Sheets API v4"
 msgstr ""
 
 #: includes/pages/dashboard.php:565
-#: includes/pages/google-sheet-settings.php:488
+#: includes/pages/google-sheet-settings.php:487
 msgid "One-Click Authentication"
 msgstr ""
 
 #: includes/pages/dashboard.php:566
-#: includes/pages/google-sheet-settings.php:489
+#: includes/pages/google-sheet-settings.php:488
 msgid "Authenticated Email Display"
 msgstr ""
 
 #: includes/pages/dashboard.php:567
-#: includes/pages/google-sheet-settings.php:490
+#: includes/pages/google-sheet-settings.php:489
 msgid "Click & Fetch Automation"
 msgstr ""
 
 #: includes/pages/dashboard.php:568
-#: includes/pages/google-sheet-settings.php:491
+#: includes/pages/google-sheet-settings.php:490
 msgid "Create New Spreadsheet"
 msgstr ""
 
 #: includes/pages/dashboard.php:569
-#: includes/pages/google-sheet-settings.php:492
+#: includes/pages/google-sheet-settings.php:491
 msgid "Manual Sheet / Tab Name"
 msgstr ""
 
 #: includes/pages/dashboard.php:572
-#: includes/pages/google-sheet-settings.php:497
+#: includes/pages/google-sheet-settings.php:496
 msgid "Automated Sheet & Tab"
 msgstr ""
 
 #: includes/pages/dashboard.php:573
-#: includes/pages/google-sheet-settings.php:498
+#: includes/pages/google-sheet-settings.php:497
 msgid "Multiple Feeds to Sheets"
 msgstr ""
 
 #: includes/pages/dashboard.php:574
-#: includes/pages/google-sheet-settings.php:499
+#: includes/pages/google-sheet-settings.php:498
 msgid "Drag-and-Drop Column Order"
 msgstr ""
 
 #: includes/pages/dashboard.php:575
-#: includes/pages/google-sheet-settings.php:500
+#: includes/pages/google-sheet-settings.php:499
 msgid "Headers On / Off + Rename"
 msgstr ""
 
 #: includes/pages/dashboard.php:576
-#: includes/pages/google-sheet-settings.php:501
+#: includes/pages/google-sheet-settings.php:500
 #: includes/pages/gs-integrate-demo.php:50
 msgid "Image / PDF Attachment Link"
 msgstr ""
 
 #: includes/pages/dashboard.php:577
-#: includes/pages/google-sheet-settings.php:502
+#: includes/pages/google-sheet-settings.php:501
 msgid "Freeze & Color Headers"
 msgstr ""
 
 #: includes/pages/dashboard.php:580
-#: includes/pages/google-sheet-settings.php:506
+#: includes/pages/google-sheet-settings.php:505
 msgid "Sync Past Entries"
 msgstr ""
 
 #: includes/pages/dashboard.php:581
-#: includes/pages/google-sheet-settings.php:507
+#: includes/pages/google-sheet-settings.php:506
 #: includes/pages/gs-integrate-demo.php:46
 msgid "Role Management"
 msgstr ""
 
 #: includes/pages/dashboard.php:582
-#: includes/pages/google-sheet-settings.php:508
+#: includes/pages/google-sheet-settings.php:507
 #: includes/pages/gs-integrate-demo.php:34
 msgid "Quick Configuration"
 msgstr ""
 
 #: includes/pages/dashboard.php:583
-#: includes/pages/google-sheet-settings.php:509
+#: includes/pages/google-sheet-settings.php:508
 msgid "Multi-Language Support"
 msgstr ""
 
 #: includes/pages/dashboard.php:584
-#: includes/pages/google-sheet-settings.php:510
+#: includes/pages/google-sheet-settings.php:509
 msgid "Multi-Site Support"
 msgstr ""
 
 #: includes/pages/dashboard.php:585
-#: includes/pages/google-sheet-settings.php:511
+#: includes/pages/google-sheet-settings.php:510
 msgid "Latest WP & PHP Support"
 msgstr ""
 
@@ -2086,6 +2100,8 @@ msgstr ""
 #: includes/pages/gs-cf7-general-setting.php:86
 #: includes/pages/gs-integration.php:1317
 #: includes/pages/gs-service-integration.php:257
+#: includes/pages/gs-webhooks.php:168 includes/pages/gs-webhooks.php:181
+#: includes/pages/gs-webhooks.php:339
 msgid "Cancel"
 msgstr ""
 
@@ -2099,82 +2115,90 @@ msgstr ""
 msgid "upgrading to Pro"
 msgstr ""
 
-#: includes/pages/google-sheet-settings.php:146
+#: includes/pages/google-sheet-settings.php:145
+#: includes/pages/gs-global-notices.php:131
 #: includes/pages/gs-integration.php:129
 msgid "Authenticate with Your Google Account"
 msgstr ""
 
-#: includes/pages/google-sheet-settings.php:150
+#: includes/pages/google-sheet-settings.php:149
 msgid "Your connection has expired or hasn’t been set up yet."
 msgstr ""
 
-#: includes/pages/google-sheet-settings.php:154
+#: includes/pages/google-sheet-settings.php:153
 msgid ""
 "Your Google connection is missing or expired. Please authenticate to "
 "continue syncing data without interruptions."
 msgstr ""
 
-#: includes/pages/google-sheet-settings.php:161
+#: includes/pages/google-sheet-settings.php:160
+#: includes/pages/gs-global-notices.php:134
 msgid "Authenticate Now"
 msgstr ""
 
-#: includes/pages/google-sheet-settings.php:168
+#: includes/pages/google-sheet-settings.php:167
+#: includes/pages/gs-global-notices.php:135
 msgid "Learn How"
 msgstr ""
 
-#: includes/pages/google-sheet-settings.php:188
+#: includes/pages/google-sheet-settings.php:187
+#: includes/pages/gs-global-notices.php:151
 msgid "Enjoying the Plugin?"
 msgstr ""
 
-#: includes/pages/google-sheet-settings.php:192
+#: includes/pages/google-sheet-settings.php:191
 msgid ""
 "If you are enjoying the plugin, please consider leaving a 5-star review. "
 "Your support helps us improve and grow."
 msgstr ""
 
-#: includes/pages/google-sheet-settings.php:202
+#: includes/pages/google-sheet-settings.php:201
+#: includes/pages/gs-global-notices.php:154
 msgid "Ok, you deserve it!"
 msgstr ""
 
-#: includes/pages/google-sheet-settings.php:206
+#: includes/pages/google-sheet-settings.php:205
+#: includes/pages/gs-global-notices.php:155
 msgid "I already did"
 msgstr ""
 
-#: includes/pages/google-sheet-settings.php:214
+#: includes/pages/google-sheet-settings.php:213
+#: includes/pages/gs-global-notices.php:156
 msgid "I need help"
 msgstr ""
 
-#: includes/pages/google-sheet-settings.php:219
-#: includes/pages/google-sheet-settings.php:268
-#: includes/pages/google-sheet-settings.php:319
+#: includes/pages/google-sheet-settings.php:218
+#: includes/pages/google-sheet-settings.php:267
+#: includes/pages/google-sheet-settings.php:318
+#: includes/pages/gs-global-notices.php:157
 msgid "Maybe Later"
 msgstr ""
 
-#: includes/pages/google-sheet-settings.php:242
+#: includes/pages/google-sheet-settings.php:241
 msgid "Enhance Your Setup"
 msgstr ""
 
-#: includes/pages/google-sheet-settings.php:246
+#: includes/pages/google-sheet-settings.php:245
 msgid "Extend your workflow with our add-ons."
 msgstr ""
 
-#: includes/pages/google-sheet-settings.php:250
+#: includes/pages/google-sheet-settings.php:249
 msgid "Discover tools that integrate seamlessly and help you get more done."
 msgstr ""
 
-#: includes/pages/google-sheet-settings.php:258
+#: includes/pages/google-sheet-settings.php:257
 msgid "Explore Add-ons"
 msgstr ""
 
-#: includes/pages/google-sheet-settings.php:264
+#: includes/pages/google-sheet-settings.php:263
 msgid "View Details"
 msgstr ""
 
-#: includes/pages/google-sheet-settings.php:292
+#: includes/pages/google-sheet-settings.php:291
 msgid "Unlock Advance Features of CF7 Google Sheet Connector Pro"
 msgstr ""
 
-#: includes/pages/google-sheet-settings.php:296
+#: includes/pages/google-sheet-settings.php:295
 msgid ""
 "Use advanced features like Manual Authentication and automatic field "
 "mapping, no need to create columns in Google Sheets manually. Choose only "
@@ -2182,52 +2206,52 @@ msgid ""
 "entries, and get priority support."
 msgstr ""
 
-#: includes/pages/google-sheet-settings.php:306
+#: includes/pages/google-sheet-settings.php:305
 msgid "View License Types"
 msgstr ""
 
-#: includes/pages/google-sheet-settings.php:314
+#: includes/pages/google-sheet-settings.php:313
 msgid "Compare Features"
 msgstr ""
 
-#: includes/pages/google-sheet-settings.php:359
+#: includes/pages/google-sheet-settings.php:358
 msgid "v"
 msgstr ""
 
-#: includes/pages/google-sheet-settings.php:398
+#: includes/pages/google-sheet-settings.php:397
 msgid "Google Sheet"
 msgstr ""
 
-#: includes/pages/google-sheet-settings.php:408
+#: includes/pages/google-sheet-settings.php:407
 msgid "Dashboard"
 msgstr ""
 
-#: includes/pages/google-sheet-settings.php:409
+#: includes/pages/google-sheet-settings.php:408
 msgid "Integration"
 msgstr ""
 
-#: includes/pages/google-sheet-settings.php:411 includes/pages/gs-cf7db.php:498
+#: includes/pages/google-sheet-settings.php:410 includes/pages/gs-cf7db.php:498
 msgid "CF7 Database"
 msgstr ""
 
-#: includes/pages/google-sheet-settings.php:412
+#: includes/pages/google-sheet-settings.php:411
 msgid "System Status"
 msgstr ""
 
-#: includes/pages/google-sheet-settings.php:413
+#: includes/pages/google-sheet-settings.php:412
 #: includes/pages/gs-privacy-gdpr.php:71
 msgid "GDPR & Privacy Policy"
 msgstr ""
 
-#: includes/pages/google-sheet-settings.php:414
+#: includes/pages/google-sheet-settings.php:413
 msgid "Extensions"
 msgstr ""
 
-#: includes/pages/google-sheet-settings.php:483
+#: includes/pages/google-sheet-settings.php:482
 msgid "Advanced Tools for Easy Spreadsheet Control"
 msgstr ""
 
-#: includes/pages/google-sheet-settings.php:484
+#: includes/pages/google-sheet-settings.php:483
 msgid ""
 "Improve your sheet management with smart automation and flexible "
 "customization features."
@@ -2371,7 +2395,7 @@ msgstr ""
 #: includes/pages/gs-beta-version.php:145
 #: includes/pages/gs-cf7-general-setting.php:61 includes/pages/gs-cf7db.php:784
 #: includes/pages/gs-privacy-gdpr.php:354
-#: includes/pages/gs-role-settings.php:154
+#: includes/pages/gs-role-settings.php:154 includes/pages/gs-webhooks.php:300
 msgid "Save Settings"
 msgstr ""
 
@@ -2448,6 +2472,10 @@ msgid "Role Permissions"
 msgstr ""
 
 #: includes/pages/gs-cf7-sheet-setting.php:28
+msgid "Webhooks"
+msgstr ""
+
+#: includes/pages/gs-cf7-sheet-setting.php:29
 msgid "Version Control"
 msgstr ""
 
@@ -2545,6 +2573,30 @@ msgstr ""
 msgid ""
 "Map mail tags with custom header name and save automatically to google "
 "sheet. "
+msgstr ""
+
+#. Author of the plugin/theme
+#: includes/pages/gs-global-notices.php:128
+#: includes/pages/gs-global-notices.php:148
+msgid "GSheetConnector"
+msgstr ""
+
+#: includes/pages/gs-global-notices.php:132
+msgid ""
+"Your Google connection for <strong>CF7 GSheetConnector</strong> is missing "
+"or expired. Please authenticate to continue syncing data without "
+"interruptions."
+msgstr ""
+
+#: includes/pages/gs-global-notices.php:138
+#: includes/pages/gs-global-notices.php:160
+msgid "Close"
+msgstr ""
+
+#: includes/pages/gs-global-notices.php:152
+msgid ""
+"If you are enjoying <strong>CF7 GSheetConnector</strong>, please consider "
+"leaving a 5-star review. Your support helps us improve and grow."
 msgstr ""
 
 #: includes/pages/gs-integrate-demo.php:12
@@ -2793,6 +2845,7 @@ msgstr ""
 
 #: includes/pages/gs-integrate-support.php:16
 #: includes/pages/gs-integrate-support.php:18
+#: includes/pages/gs-webhooks.php:236
 msgid "Documentation"
 msgstr ""
 
@@ -3610,6 +3663,221 @@ msgid ""
 "account and grant editor access for seamless synchronization."
 msgstr ""
 
+#: includes/pages/gs-webhooks.php:56
+msgid "Webhooks Integrations"
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:57
+msgid ""
+"Configure webhooks to send your Contact Form 7 submissions to Slack, Zapier, "
+"Make, a CRM or any https endpoint."
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:61 includes/pages/gs-webhooks.php:62
+msgid "+ Add Webhook"
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:62
+msgid "- Close"
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:66
+msgid ""
+"Create a webhook by entering a webhook name and selecting the contact form "
+"you want to connect."
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:69 includes/pages/gs-webhooks.php:93
+#: includes/pages/gs-webhooks.php:248
+msgid "Webhook Name"
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:70 includes/pages/gs-webhooks.php:249
+msgid "Enter webhook name"
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:74
+msgid "Select Form"
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:76
+msgid "Select a contact form"
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:81
+msgid "Please select this field"
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:83
+#: includes/pages/multisheet-sheets-connection.php:129
+msgid "Submit"
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:94
+msgid "Webhook URL"
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:95 includes/pages/gs-webhooks.php:260
+msgid "Contact Form"
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:96 includes/pages/gs-webhooks.php:291
+msgid "Format"
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:103
+msgid "No webhooks found."
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:116
+msgid "URL not set"
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:123
+msgid "Set the webhook URL to enable this webhook."
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:125
+msgid "Enable or disable this webhook"
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:134
+msgid "Edit"
+msgstr ""
+
+#. translators: %d: number of webhooks.
+#: includes/pages/gs-webhooks.php:152
+#, php-format
+msgid "%d webhook"
+msgid_plural "%d webhooks"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/pages/gs-webhooks.php:165
+msgid "Unlock multiple webhooks"
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:166
+msgid ""
+"The free version includes one webhook. Upgrade to Pro to connect more forms, "
+"choose which fields are sent and send submissions to multiple services."
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:178
+msgid "Delete Webhook"
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:179
+msgid "Are you sure you want to delete this webhook?"
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:200 includes/pages/gs-webhooks.php:227
+msgid "Back to List"
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:202
+msgid "The requested webhook or its form could not be found."
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:215 includes/pages/gs-webhooks.php:273
+msgid "Form Field"
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:217 includes/pages/gs-webhooks.php:275
+msgid "Webhook Key"
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:231
+msgid "Edit Webhook"
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:232
+msgid "Choose a form and set where its submissions are sent."
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:242
+msgid "Enter the webhook name and URL to enable this webhook."
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:244
+msgid "Enable Webhook"
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:254
+msgid "Webhook URL (POST)"
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:268
+msgid "Field Mapping"
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:269
+msgid ""
+"Every field of the selected form is sent, using its name as the webhook key. "
+"Upgrade to Pro to choose the fields and keys."
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:287
+msgid "Add Field"
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:299
+msgid "Send Test Data"
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:305
+msgid "Webhook Notes"
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:307
+msgid "The URL must start with https://. Keep it private."
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:308
+msgid "Data is sent when Contact Form 7 reports the message as sent."
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:309
+msgid "JSON: structured data, for automation tools and CRMs."
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:310
+msgid "WordWrap: one \"key: value\" line per field, as plain text."
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:311
+msgid ""
+"Slack incoming webhook URLs always receive a readable message, whichever "
+"format is selected."
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:312
+msgid ""
+"Enter a name and URL before turning on Enable Webhook. Submissions are only "
+"sent while it is on."
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:313
+msgid ""
+"Send Test Data sends sample values, so the form does not need any entries."
+msgstr ""
+
+#. translators: %s: link to webhook.site
+#: includes/pages/gs-webhooks.php:318
+#, php-format
+msgid "To test without an account, paste a URL from %s."
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:336
+msgid "Unlock custom field mapping"
+msgstr ""
+
+#: includes/pages/gs-webhooks.php:337
+msgid ""
+"Upgrade to Pro to choose which fields are sent, rename the webhook keys and "
+"add custom values."
+msgstr ""
+
 #: includes/pages/multisheet-sheets-connection.php:31
 msgid "Sheet Sync Feeds"
 msgstr ""
@@ -3638,12 +3906,9 @@ msgid ""
 "time."
 msgstr ""
 
-#: includes/pages/multisheet-sheets-connection.php:129
-msgid "Submit"
-msgstr ""
-
 #: includes/pages/multisheet-sheets-connection.php:157
 #: includes/pages/multisheet-sheets-connection.php:399
+#: includes/webhook/class-gscf7-free-webhook.php:191
 msgid "Form ID"
 msgstr ""
 
@@ -3751,6 +4016,109 @@ msgstr ""
 msgid "Enter a value"
 msgstr ""
 
+#: includes/webhook/class-gscf7-free-webhook.php:192
+msgid "Entry ID"
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/webhook/class-gscf7-free-webhook.php:338
+#, php-format
+msgid "The webhook URL returned HTTP status %d."
+msgstr ""
+
+#: includes/webhook/class-gscf7-free-webhook.php:386
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/webhook/class-gscf7-free-webhook.php:387
+msgid "Your session has expired. Reload the page and try again."
+msgstr ""
+
+#: includes/webhook/class-gscf7-free-webhook.php:388
+msgid "Webhook deleted successfully."
+msgstr ""
+
+#: includes/webhook/class-gscf7-free-webhook.php:389
+msgid "This form has no fields to send."
+msgstr ""
+
+#: includes/webhook/class-gscf7-free-webhook.php:410
+msgid "You do not have permission to manage webhooks."
+msgstr ""
+
+#: includes/webhook/class-gscf7-free-webhook.php:432
+msgid "Webhook not found."
+msgstr ""
+
+#: includes/webhook/class-gscf7-free-webhook.php:443
+msgid "The selected form could not be loaded."
+msgstr ""
+
+#: includes/webhook/class-gscf7-free-webhook.php:459
+msgid "Please enter a webhook name and select a contact form."
+msgstr ""
+
+#: includes/webhook/class-gscf7-free-webhook.php:464
+msgid ""
+"The free version supports only one webhook. Upgrade to the Pro version to "
+"create multiple webhooks."
+msgstr ""
+
+#: includes/webhook/class-gscf7-free-webhook.php:478
+#: includes/webhook/class-gscf7-free-webhook.php:544
+msgid "Could not save the webhook. Please try again."
+msgstr ""
+
+#: includes/webhook/class-gscf7-free-webhook.php:482
+msgid "Webhook added. Now set its URL."
+msgstr ""
+
+#: includes/webhook/class-gscf7-free-webhook.php:503
+msgid "Webhook name and URL are required."
+msgstr ""
+
+#: includes/webhook/class-gscf7-free-webhook.php:506
+msgid "Enter a valid public https:// URL."
+msgstr ""
+
+#: includes/webhook/class-gscf7-free-webhook.php:509
+msgid "Choose a supported format."
+msgstr ""
+
+#: includes/webhook/class-gscf7-free-webhook.php:512
+msgid "The selected form has no fields to send."
+msgstr ""
+
+#: includes/webhook/class-gscf7-free-webhook.php:547
+msgid "Webhook settings saved."
+msgstr ""
+
+#: includes/webhook/class-gscf7-free-webhook.php:557
+msgid "Turn on Enable Webhook to send test data."
+msgstr ""
+
+#. translators: %s: field name.
+#: includes/webhook/class-gscf7-free-webhook.php:564
+#, php-format
+msgid "Sample value for %s"
+msgstr ""
+
+#: includes/webhook/class-gscf7-free-webhook.php:578
+msgid "Test data sent successfully."
+msgstr ""
+
+#: includes/webhook/class-gscf7-free-webhook.php:590
+msgid "Set the webhook URL before enabling this webhook."
+msgstr ""
+
+#: includes/webhook/class-gscf7-free-webhook.php:594
+msgid "Could not update the webhook status. Please try again."
+msgstr ""
+
+#: includes/webhook/class-gscf7-free-webhook.php:608
+msgid "Could not delete the webhook. Please try again."
+msgstr ""
+
 #: lib/google-sheets.php:746
 msgid "The spreadsheet returned no worksheets."
 msgstr ""
@@ -3785,10 +4153,6 @@ msgstr ""
 msgid ""
 "Connect Contact Form 7 to Google Sheets and send form submissions to Google "
 "Sheets in a Real-Time"
-msgstr ""
-
-#. Author of the plugin/theme
-msgid "GSheetConnector"
 msgstr ""
 
 #. Author URI of the plugin/theme

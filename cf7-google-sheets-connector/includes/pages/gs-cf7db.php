@@ -1183,8 +1183,4 @@ if (is_admin()) {
 	// ==============================================  Entries Details ========================
 
 	include_once 'class-gs-cf7db-formEntryDetails.php';
-
-	// ==============================================    CSV ====================================
-
-	include_once 'class-gs-cf7db-export-csv.php';
 }

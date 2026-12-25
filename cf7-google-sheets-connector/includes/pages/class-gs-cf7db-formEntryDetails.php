@@ -53,7 +53,7 @@ class GSCF7_FormEntDetail_Table {
 			wp_die( esc_html__( 'Not valid contact form', 'cf7-google-sheets-connector' ) );
 		}
 
-		$form_data = unserialize( $results[0]->value );
+		$form_data = unserialize( $results[0]->value, array( 'allowed_classes' => false ) );
 
 		if ( ! is_array( $form_data ) ) {
 			$form_data = array();

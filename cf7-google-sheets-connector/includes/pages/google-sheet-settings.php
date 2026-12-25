@@ -86,10 +86,9 @@ $gscf7_plugin_version = defined('GS_CONNECTOR_VERSION') ? GS_CONNECTOR_VERSION :
 
 	$gscf7_show_auth_notice = ! $gscf7_is_authenticated;
 
-	$gscf7_install_time     = strtotime(get_option('gscf7_free_install_time'));
+	// Saved as a timestamp; a date string is also accepted.
 	$gscf7_install_time_raw = get_option('gscf7_free_install_time');
-
-	$gscf7_install_time = $gscf7_install_time_raw ? strtotime($gscf7_install_time_raw) : 0;
+	$gscf7_install_time     = is_numeric($gscf7_install_time_raw) ? (int) $gscf7_install_time_raw : (int) strtotime((string) $gscf7_install_time_raw);
 
 	$gscf7_time_passed = $gscf7_install_time && (time() - $gscf7_install_time >= 2 * DAY_IN_SECONDS);
 

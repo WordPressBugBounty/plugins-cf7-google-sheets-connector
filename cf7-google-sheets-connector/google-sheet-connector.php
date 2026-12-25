@@ -6,7 +6,7 @@
  * Description: Connect Contact Form 7 to Google Sheets and send form submissions to Google Sheets in a Real-Time
  * Requires at least: 6.7
  * Requires PHP: 7.4
- * Version: 5.6.2
+ * Version: 5.6.3
  * Author: GSheetConnector
  * Author URI: https://www.gsheetconnector.com/
  * Text Domain: cf7-google-sheets-connector
@@ -120,8 +120,8 @@ if (! function_exists('cgsc_fs')) {
 }
 
 // Declare some global constants
-define('GS_CONNECTOR_VERSION', '5.6.2');
-define('GS_CONNECTOR_DB_VERSION', '5.6.2');
+define('GS_CONNECTOR_VERSION', '5.6.3');
+define('GS_CONNECTOR_DB_VERSION', '5.6.3');
 define('GS_CONNECTOR_ROOT', __DIR__);
 define('GS_CONNECTOR_URL', plugins_url('/', __FILE__));
 define('GS_CONNECTOR_BASE_FILE', basename(__DIR__) . '/google-sheet-connector.php');
@@ -162,6 +162,12 @@ function gsfff_connector_free_load_textdomain()
 if (! class_exists('Gs_Connector_Free_Utility')) {
 	include GS_CONNECTOR_ROOT . '/includes/class-gs-utility.php';
 }
+// Since 5.6.3: site-wide authentication and review notices (never reached while Pro is active).
+if (is_admin()) {
+	include_once GS_CONNECTOR_ROOT . '/includes/pages/gs-global-notices.php';
+}
+// Since 5.6.3: webhooks (Settings > Webhooks). Never reached while Pro is active, which has its own.
+include_once GS_CONNECTOR_ROOT . '/includes/webhook/class-gscf7-free-webhook.php';
 // Since 5.6.2: read credentials left encrypted by the Pro plugin.
 add_filter('option_gs_token', array('Gs_Connector_Free_Utility', 'decrypt_pro_credential'));
 add_filter('option_gs_cf7_service_account_json', array('Gs_Connector_Free_Utility', 'decrypt_pro_credential'));
@@ -1245,6 +1251,9 @@ class Gs_Connector_Free_Init
 	public function save_gs_cf7db_setting()
 	{
 		check_ajax_referer('gs-ajax-nonce', 'security');
+		if (! current_user_can('manage_options')) {
+			wp_send_json_error(array('message' => __('Permission denied.', 'cf7-google-sheets-connector')), 403);
+		}
 		$value = isset($_POST['gs_cf7db_setting']) ? intval($_POST['gs_cf7db_setting']) : 0;
 		update_option('gs_cf7db_setting', $value);
 		// if ($value == 1) {
@@ -2363,6 +2372,7 @@ class Gs_Connector_Free_Init
 			'gscf7_privacy_settings',
 			'gscf7_privacy_consent_log',
 			'gscf7_free_install_time',
+			'gscf7_webhook_schema',
 			'gscf7_uninstall_settings_free',
 		);
 
@@ -2375,7 +2385,7 @@ class Gs_Connector_Free_Init
 		delete_post_meta_by_key('gs_settings');
 
 		// Child tables first: tables left by Pro reference cf7gs_feeds by foreign key.
-		$tables = array('cf7gs_conditional_rules', 'cf7gs_conditional_logic', 'cf7gs_settings', 'cf7gs_tag_mappings', 'cf7gs_headers', 'cf7gs_pipes', 'cf7gs_feeds', 'gscf7_error_logs', 'cf7db_gsheet_forms');
+		$tables = array('cf7gs_conditional_rules', 'cf7gs_conditional_logic', 'cf7gs_settings', 'cf7gs_tag_mappings', 'cf7gs_headers', 'cf7gs_pipes', 'cf7gs_feeds', 'gscf7_error_logs', 'cf7db_gsheet_forms', 'cf7gs_webhooks');
 
 		foreach ($tables as $table) {
 			$wpdb->query('DROP TABLE IF EXISTS `' . esc_sql($wpdb->prefix . $table) . '`');

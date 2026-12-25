@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GSheetConnector for CF7\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-21 16:34+0530\n"
-"PO-Revision-Date: 2026-11-21 17:20+0530\n"
+"POT-Creation-Date: 2026-12-25 17:21+0530\n"
+"PO-Revision-Date: 2026-12-25 18:36+0530\n"
 "Last-Translator: POForge <noreply@poforge.com>\n"
 "Language-Team: de_DE <noreply@poforge.com>\n"
 "Language: de_DE\n"
@@ -28,269 +28,152 @@ msgstr "14"
 msgid "15"
 msgstr "15"
 
+msgid ""
+"Your Google connection for <strong>CF7 GSheetConnector</strong> is missing or "
+"expired. Please authenticate to continue syncing data without interruptions."
+msgstr ""
+"Ihre Google-Verbindung für <strong>CF7 GSheetConnector</strong> fehlt oder ist "
+"abgelaufen. Bitte authentifizieren Sie sich, um die Daten ohne Unterbrechungen "
+"weiter zu synchronisieren."
+
+msgid ""
+"If you are enjoying <strong>CF7 GSheetConnector</strong>, please consider leaving "
+"a 5-star review. Your support helps us improve and grow."
+msgstr ""
+"Wenn Ihnen <strong>CF7 GSheetConnector</strong> gefällt, ziehen Sie bitte in "
+"Betracht, eine 5-Sterne-Bewertung abzugeben. Ihre Unterstützung hilft uns, uns zu "
+"verbessern und zu wachsen."
+
+msgid ""
+"Configure webhooks to send your Contact Form 7 submissions to Slack, Zapier, "
+"Make, a CRM or any https endpoint."
+msgstr ""
+"Konfigurieren Sie Webhooks, um Ihre Kontaktformular 7-Einsendungen an Slack, "
+"Zapier, Make, ein CRM oder einen beliebigen HTTPS-Endpunkt zu senden."
+
+msgid ""
+"Create a webhook by entering a webhook name and selecting the contact form you "
+"want to connect."
+msgstr ""
+"Erstellen Sie einen Webhook, indem Sie einen Webhook-Namen eingeben und das "
+"Kontaktformular auswählen, das Sie verbinden möchten."
+
+msgid "Select a contact form"
+msgstr "Wählen Sie ein Kontaktformular aus"
+
+msgid "Contact Form"
+msgstr "Kontaktformular"
+
+msgid "Unlock multiple webhooks"
+msgstr "Mehrere Webhooks freischalten"
+
+msgid ""
+"The free version includes one webhook. Upgrade to Pro to connect more forms, "
+"choose which fields are sent and send submissions to multiple services."
+msgstr ""
+"Die kostenlose Version enthält einen Webhook. Aktualisieren Sie auf Pro, um mehr "
+"Formulare zu verbinden, auszuwählen, welche Felder gesendet werden, und "
+"Einsendungen an mehrere Dienste zu senden."
+
+msgid "The requested webhook or its form could not be found."
+msgstr "Der angeforderte Webhook oder sein Formular konnte nicht gefunden werden."
+
+msgid "Choose a form and set where its submissions are sent."
+msgstr ""
+"Wählen Sie ein Formular aus und legen Sie fest, wohin seine Einsendungen gesendet "
+"werden."
+
+msgid "Webhook URL (POST)"
+msgstr "Webhook-URL (POST)"
+
+msgid "Field Mapping"
+msgstr "Feldzuordnung"
+
+msgid ""
+"Every field of the selected form is sent, using its name as the webhook key. "
+"Upgrade to Pro to choose the fields and keys."
+msgstr ""
+"Jedes Feld des ausgewählten Formulars wird gesendet, wobei sein Name als Webhook-"
+"Schlüssel verwendet wird. Aktualisieren Sie auf Pro, um die Felder und Schlüssel "
+"auszuwählen."
+
+msgid "The URL must start with https://. Keep it private."
+msgstr "Die URL muss mit https:// beginnen. Halten Sie sie privat."
+
+msgid "Data is sent when Contact Form 7 reports the message as sent."
+msgstr ""
+"Daten werden gesendet, wenn das Kontaktformular 7 die Nachricht als gesendet "
+"meldet."
+
+msgid "JSON: structured data, for automation tools and CRMs."
+msgstr "JSON: strukturierte Daten, für Automatisierungstools und CRMs."
+
+msgid "WordWrap: one \"key: value\" line per field, as plain text."
+msgstr "WordWrap: eine \"key: value\"-Zeile pro Feld, als reiner Text."
+
+msgid ""
+"Slack incoming webhook URLs always receive a readable message, whichever format "
+"is selected."
+msgstr ""
+"Slack eingehende Webhook-URLs erhalten immer eine lesbare Nachricht, unabhängig "
+"vom ausgewählten Format."
+
+msgid ""
+"Enter a name and URL before turning on Enable Webhook. Submissions are only sent "
+"while it is on."
+msgstr ""
+"Geben Sie einen Namen und eine URL ein, bevor Sie Enable Webhook aktivieren. "
+"Einsendungen werden nur gesendet, solange es aktiviert ist."
+
+msgid "Send Test Data sends sample values, so the form does not need any entries."
+msgstr ""
+"Send Test Data sendet Beispielwerte, sodass das Formular keine Einträge benötigt."
+
+msgid "To test without an account, paste a URL from %s."
+msgstr "Um ohne ein Konto zu testen, fügen Sie eine URL von %s ein."
+
+msgid "Unlock custom field mapping"
+msgstr "Benutzerdefinierte Feldzuordnung freischalten"
+
+msgid ""
+"Upgrade to Pro to choose which fields are sent, rename the webhook keys and add "
+"custom values."
+msgstr ""
+"Aktualisieren Sie auf Pro, um auszuwählen, welche Felder gesendet werden, die "
+"Webhook-Schlüssel umzubenennen und benutzerdefinierte Werte hinzuzufügen."
+
+msgid "Your session has expired. Reload the page and try again."
+msgstr ""
+"Ihre Sitzung ist abgelaufen. Laden Sie die Seite neu und versuchen Sie es erneut."
+
+msgid "Webhook deleted successfully."
+msgstr "Webhook erfolgreich gelöscht."
+
+msgid "Webhook not found."
+msgstr "Webhook nicht gefunden."
+
+msgid "Please enter a webhook name and select a contact form."
+msgstr ""
+"Bitte geben Sie einen Webhook-Namen ein und wählen Sie ein Kontaktformular aus."
+
+msgid ""
+"The free version supports only one webhook. Upgrade to the Pro version to create "
+"multiple webhooks."
+msgstr ""
+"Die kostenlose Version unterstützt nur einen Webhook. Aktualisieren Sie auf die "
+"Pro-Version, um mehrere Webhooks zu erstellen."
+
+msgid "Webhook added. Now set its URL."
+msgstr "Webhook hinzugefügt. Jetzt setzen Sie seine URL fest."
+
+msgid "Choose a supported format."
+msgstr "Wählen Sie ein unterstütztes Format aus."
+
+msgid "Webhook settings saved."
+msgstr "Webhook-Einstellungen gespeichert."
+
 msgid "Idle while CF7 Google Sheet Connector PRO is active."
 msgstr "Im Leerlauf, während CF7 Google Sheet Connector PRO aktiv ist."
-
-msgid "%d saved entry in the file was not imported."
-msgstr "%d gespeicherter Eintrag in der Datei wurde nicht importiert."
-
-msgid "Failed to clear logs."
-msgstr "Protokolle konnten nicht gelöscht werden."
-
-msgid "Invalid JSON: file is not a service_account type."
-msgstr "Ungültiges JSON: Die Datei ist nicht vom Typ service_account."
-
-msgid "Invalid JSON format"
-msgstr "Ungültiges JSON-Format"
-
-msgid "No Contact Form 7 feeds found."
-msgstr "Keine Contact Form 7-Feeds gefunden."
-
-msgid "Filesystem access is unavailable on this site."
-msgstr "Dateisystemzugriff ist auf dieser Website nicht verfügbar."
-
-msgid "Service account"
-msgstr "Dienstkonto"
-
-msgid "Connected Email Account: %s"
-msgstr "Verbundenes E-Mail-Konto: %s"
-
-msgid "Red status means permission is missing. Please grant editor access."
-msgstr ""
-"Roter Status bedeutet, dass die Berechtigung fehlt. Bitte gewähren Sie Editor-"
-"Zugriff."
-
-msgid ""
-"Control how and when your form data is sent to Google Sheets using powerful "
-"conditional rules. Automatic filter, route, and manage submissions based on user "
-"input."
-msgstr ""
-"Steuern Sie, wie und wann Ihre Formulardaten an Google Sheets gesendet werden, "
-"mithilfe leistungsstarker Bedingungen. Automatisieren Sie die Filterung, das "
-"Routing und die Verwaltung von Einsendungen basierend auf Benutzereingaben."
-
-msgid "No special mail tags available."
-msgstr "Keine speziellen Mail-Tags verfügbar."
-
-msgid "Spread Sheet"
-msgstr "Tabellenblatt"
-
-msgid "%s item"
-msgstr "%s Element"
-
-msgid "Not valid contact form"
-msgstr "Nicht gültiges Kontaktformular"
-
-msgid "Sending entries to Google Sheets in bulk is available in the Pro version."
-msgstr ""
-"Das Senden von Einträgen in großen Mengen an Google Sheets ist in der Pro-Version "
-"verfügbar."
-
-msgid "Single Sheet connection Sync Error:"
-msgstr "Fehler beim Synchronisieren der Einzelblattverbindung:"
-
-msgid "Data synced successfully for Single Sheet Connection."
-msgstr "Daten erfolgreich für die Einzelblattverbindung synchronisiert."
-
-msgid "Unknown response from Google Sheets API for Single Sheet Connection."
-msgstr "Unbekannte Antwort von der Google Sheets API für die Einzelblattverbindung."
-
-msgid "Multi Sheet connection Sync Error:"
-msgstr "Fehler beim Synchronisieren der Mehrblattverbindung:"
-
-msgid "Data synced successfully for Multi Sheet Connection."
-msgstr "Daten erfolgreich für die Mehrblattverbindung synchronisiert."
-
-msgid "Unknown response from Google Sheets API for Multi Sheet Connection."
-msgstr "Unbekannte Antwort von der Google Sheets API für die Mehrblattverbindung."
-
-msgid "Integration of Contact Form with Google Sheet"
-msgstr "Integration des Kontaktformulars mit Google Sheets"
-
-msgid "Plugin Settings – PRO Version"
-msgstr "Plugin-Einstellungen – PRO-Version"
-
-msgid "Role Settings – PRO Version"
-msgstr "Rolleneinstellungen – PRO-Version"
-
-msgid "CF7 Database – PRO Version"
-msgstr "CF7-Datenbank – PRO-Version"
-
-msgid "CF7 Conditional Logic – PRO Version"
-msgstr "CF7-Bedingte Logik – PRO-Version"
-
-msgid "All Forms"
-msgstr "Alle Formulare"
-
-msgid "The requested package is not from a trusted source."
-msgstr "Das angeforderte Paket stammt nicht von einer vertrauenswürdigen Quelle."
-
-msgid ""
-"You`re using CF7 Google Sheet Connector Lite. To unlock more features consider "
-msgstr ""
-"Sie verwenden CF7 Google Sheet Connector Lite. Um weitere Funktionen "
-"freizuschalten, ziehen Sie in Betracht "
-
-msgid "Unlock Advance Features of CF7 Google Sheet Connector Pro"
-msgstr "Erweiterte Funktionen von CF7 Google Sheet Connector Pro freischalten"
-
-msgid ""
-"Use advanced features like Manual Authentication and automatic field mapping, no "
-"need to create columns in Google Sheets manually. Choose only the fields you need "
-"with simple toggles, use advanced tags, sync past form entries, and get priority "
-"support."
-msgstr ""
-"Nutzen Sie erweiterte Funktionen wie manuelle Authentifizierung und automatische "
-"Feldzuordnung, es ist nicht nötig, Spalten in Google Sheets manuell zu erstellen. "
-"Wählen Sie nur die benötigten Felder mit einfachen Schaltern aus, verwenden Sie "
-"erweiterte Tags, synchronisieren Sie frühere Formeinträge und erhalten Sie "
-"Prioritätsunterstützung."
-
-msgid "Recent Entries"
-msgstr "Neueste Einträge"
-
-msgid "No entries have been recorded yet."
-msgstr "Es wurden noch keine Einträge aufgezeichnet."
-
-msgid "Google Sheets Integration for CF7"
-msgstr "Google Sheets-Integration für CF7"
-
-msgid "Select how CF7 should authenticate with Google Sheets."
-msgstr "Wählen Sie aus, wie CF7 sich bei Google Sheets authentifizieren soll."
-
-msgid ""
-"Sign in with your Google account to connect Contact Form 7 with Google Sheets. "
-"Once connected, your data syncs based on your settings. Learn more in the "
-"documentation"
-msgstr ""
-"Melden Sie sich mit Ihrem Google-Konto an, um Contact Form 7 mit Google Sheets zu "
-"verbinden. Nach der Verbindung werden Ihre Daten basierend auf Ihren "
-"Einstellungen synchronisiert. Weitere Informationen finden Sie in der "
-"Dokumentation"
-
-msgid ""
-"<p class=\"fw-400 text-dark\"><strong>Google Drive</strong> and <strong>Google "
-"Sheets</strong> permissions were not granted during authentication with Google.</"
-"p>\n"
-"\n"
-"                                        <p class=\"fw-400 text-"
-"dark\"><strong>Refer to Step 4 in the Connection Guide shown alongside.</"
-"strong><br> Then, deactivate the connection and re-authorize it, ensuring both "
-"Google Drive and Google Sheets permissions are enabled.</p>"
-msgstr ""
-"<p class=\"fw-400 text-dark\"><strong>Google Drive</strong> und <strong>Google "
-"Sheets</strong> Berechtigungen wurden während der Authentifizierung mit Google "
-"nicht gewährt.</p>\n"
-"\n"
-"                                        <p class=\"fw-400 text-"
-"dark\"><strong>Siehe Schritt 4 im Verbindungsleitfaden, der nebenstehend "
-"angezeigt wird.</strong><br> Deaktivieren Sie dann die Verbindung und "
-"autorisieren Sie sie neu, wobei Sie sicherstellen, dass sowohl Google Drive- als "
-"auch Google Sheets-Berechtigungen aktiviert sind.</p>"
-
-msgid ""
-"Updated Google API credentials are available. Reconnecting your Google account "
-"will apply them."
-msgstr ""
-"Aktualisierte Google API-Anmeldeinformationen sind verfügbar. Eine erneute "
-"Verbindung Ihres Google-Kontos wird diese anwenden."
-
-msgid "Sign in with Google again"
-msgstr "Melden Sie sich erneut bei Google an"
-
-msgid ""
-"Connect CF7 to Google Sheets using your own Google Cloud project.\n"
-"\n"
-"                        Ideal for advanced users who need full API control, "
-"custom OAuth setup,\n"
-"\n"
-"                        and independent credential management."
-msgstr ""
-"Verbinden Sie CF7 mit Google Sheets über Ihr eigenes Google Cloud-Projekt.\n"
-"\n"
-"                        Ideal für fortgeschrittene Benutzer, die vollständige API-"
-"Kontrolle, benutzerdefinierte OAuth-Einrichtung,\n"
-"\n"
-"                        und unabhängige Anmeldeinformationen benötigen."
-
-msgid ""
-"Securely connect CF7 to Google Sheets using a Google Cloud Service Account JSON "
-"key. Ideal for automated server-to-server syncing without requiring manual Google "
-"login."
-msgstr ""
-"Stellen Sie eine sichere Verbindung zwischen CF7 und Google Sheets über einen "
-"JSON-Schlüssel für das Google Cloud-Servicekonto her. Ideal für automatisierte "
-"Server-zu-Server-Synchronisierung ohne manuelle Google-Anmeldung."
-
-msgid ""
-"Are you sure you want to deactivate Google Sheets integration?\n"
-"\n"
-"            This will stop syncing your form entries."
-msgstr ""
-"Sind Sie sicher, dass Sie die Google Sheets-Integration deaktivieren möchten?\n"
-"\n"
-"            Damit wird die Synchronisierung Ihrer Formulareinträge gestoppt."
-
-msgid "Shown automatically on your site’s designated Privacy Policy page:"
-msgstr ""
-"Automatisch auf der angegebenen Datenschutzrichtlinien-Seite Ihrer Website "
-"angezeigt:"
-
-msgid ""
-"Customize this message to match your website`s data practices. The notice is "
-"displayed according to the setting selected above."
-msgstr ""
-"Passen Sie diese Nachricht an, um den Datenschutzpraktiken Ihrer Website zu "
-"entsprechen. Die Benachrichtigung wird entsprechend der oben ausgewählten "
-"Einstellung angezeigt."
-
-msgid "Save Settings sucessfull."
-msgstr "Einstellungen erfolgreich gespeichert."
-
-msgid ""
-"Plugin Access controls main plugin settings, while Form Permissions controls "
-"access inside Contact Form 7 forms."
-msgstr ""
-"Plugin-Zugriffsrechte steuern die Haupteinstellungen des Plugins, während die "
-"Formulareinstellungen den Zugriff innerhalb der Contact Form 7-Formulare steuern."
-
-msgid ""
-"Click Create Service Account and enter a meaningful name like ex.CF7 Forms GSheet."
-msgstr ""
-"Klicken Sie auf Dienstkonto erstellen und geben Sie einen aussagekräftigen Namen "
-"wie z.B. CF7 Forms GSheet ein."
-
-msgid "cf7 test"
-msgstr "cf7 test"
-
-msgid "contact 4"
-msgstr "kontakt 4"
-
-msgid "May 9, 2026 7:38 pm (Asia/Kolkata)"
-msgstr "9. Mai 2026, 19:38 Uhr (Asien/Kolkata)"
-
-msgid "The spreadsheet returned no worksheets."
-msgstr "Die Tabelle hat keine Arbeitsblätter zurückgegeben."
-
-msgid "Unexpected response from the Google Sheets API."
-msgstr "Unerwartete Antwort von der Google Sheets API."
-
-msgid "The configured worksheet tab could not be found in the spreadsheet."
-msgstr ""
-"Der konfigurierte Arbeitsblatt-Tab konnte in der Tabelle nicht gefunden werden."
-
-msgid ""
-"The worksheet has no header row, so submitted fields cannot be mapped to columns."
-msgstr ""
-"Das Arbeitsblatt hat keine Kopfzeile, daher können die eingereichten Felder nicht "
-"den Spalten zugeordnet werden."
-
-msgid ""
-"The row was appended starting at column %1$s instead of column A (%2$s); "
-"realigning it under the header row."
-msgstr ""
-"Die Zeile wurde ab Spalte %1$s anstelle von Spalte A (%2$s) angehängt; sie wird "
-"unter der Kopfzeile neu ausgerichtet."
 
 msgid "Settings"
 msgstr "Einstellungen"
@@ -319,6 +202,9 @@ msgstr "Google Sheets"
 
 msgid "You are not allowed to access this page."
 msgstr "Sie sind nicht berechtigt, auf diese Seite zuzugreifen."
+
+msgid "Permission denied."
+msgstr "Zugriff verweigert."
 
 msgid "ID"
 msgstr "ID"
@@ -354,9 +240,6 @@ msgstr "Upgrade auf Pro"
 msgid "Contact Form 7 - GSheetConnector"
 msgstr "Contact Form 7 - GSheetConnector"
 
-msgid "Permission denied."
-msgstr "Zugriff verweigert."
-
 msgid "Invalid form ID."
 msgstr "Ungültige Formular-ID."
 
@@ -391,6 +274,9 @@ msgstr ""
 
 msgid "Form imported successfully."
 msgstr "Formular erfolgreich importiert."
+
+msgid "%d saved entry in the file was not imported."
+msgstr "%d gespeicherter Eintrag in der Datei wurde nicht importiert."
 
 msgid ""
 "Your form submission will be securely sent to and stored in Google Sheets to help "
@@ -511,20 +397,35 @@ msgstr ""
 msgid "Privacy, GDPR & Branding settings saved successfully."
 msgstr "Datenschutz, DSGVO- und Branding-Einstellungen erfolgreich gespeichert."
 
+msgid "Failed to clear logs."
+msgstr "Protokolle konnten nicht gelöscht werden."
+
 msgid "Logs cleared successfully."
 msgstr "Protokolle erfolgreich gelöscht."
 
 msgid "Your uploaded JSON key is invalid."
 msgstr "Ihr hochgeladener JSON-Schlüssel ist ungültig."
 
+msgid "Invalid JSON: file is not a service_account type."
+msgstr "Ungültiges JSON: Die Datei ist nicht vom Typ service_account."
+
 msgid "Permission denied"
 msgstr "Zugriff verweigert"
+
+msgid "Invalid JSON format"
+msgstr "Ungültiges JSON-Format"
+
+msgid "Invalid authentication method."
+msgstr "Ungültige Authentifizierungsmethode."
 
 msgid "Feed Name"
 msgstr "Feed-Name"
 
 msgid "Sheet URL"
 msgstr "Blatt-URL"
+
+msgid "No Contact Form 7 feeds found."
+msgstr "Keine Contact Form 7-Feeds gefunden."
 
 msgid "Not connected"
 msgstr "Nicht verbunden"
@@ -568,6 +469,9 @@ msgstr ""
 "anmelden\" und versuche erneut, eine Verbindung herzustellen. Wenn das Problem "
 "weiterhin besteht, überprüfe die Fehlerprotokolle unten auf Details."
 
+msgid "Filesystem access is unavailable on this site."
+msgstr "Dateisystemzugriff ist auf dieser Website nicht verfügbar."
+
 msgid "Existing"
 msgstr "Vorhanden"
 
@@ -594,6 +498,9 @@ msgstr "Echtzeit-Synchronisierung der Einsendungen"
 
 msgid "Spreadsheet download option"
 msgstr "Option zum Herunterladen der Tabelle"
+
+msgid "Service account"
+msgstr "Dienstkonto"
 
 msgid "Existing Client / Secret Key (Auto Setup)."
 msgstr "Vorhandener Client / Geheimschlüssel (Automatische Einrichtung)."
@@ -669,6 +576,9 @@ msgstr "Pro"
 msgid "Google Account Connection"
 msgstr "Google-Konto-Verbindung"
 
+msgid "Connected Email Account: %s"
+msgstr "Verbundenes E-Mail-Konto: %s"
+
 msgid " Connected"
 msgstr " Verbunden"
 
@@ -733,6 +643,11 @@ msgid "Green status means the spreadsheet access is configured correctly."
 msgstr ""
 "Der grüne Status bedeutet, dass der Zugriff auf das Spreadsheet korrekt "
 "konfiguriert ist."
+
+msgid "Red status means permission is missing. Please grant editor access."
+msgstr ""
+"Roter Status bedeutet, dass die Berechtigung fehlt. Bitte gewähren Sie Editor-"
+"Zugriff."
 
 msgid "Sharing Required"
 msgstr "Freigabe erforderlich"
@@ -876,6 +791,15 @@ msgstr "Besondere Mail-Tags"
 msgid "Custom Mail Tags"
 msgstr "Benutzerdefinierte Mail-Tags"
 
+msgid ""
+"Control how and when your form data is sent to Google Sheets using powerful "
+"conditional rules. Automatic filter, route, and manage submissions based on user "
+"input."
+msgstr ""
+"Steuern Sie, wie und wann Ihre Formulardaten an Google Sheets gesendet werden, "
+"mithilfe leistungsstarker Bedingungen. Automatisieren Sie die Filterung, das "
+"Routing und die Verwaltung von Einsendungen basierend auf Benutzereingaben."
+
 msgid "Process this feed if"
 msgstr "Verarbeiten Sie diesen Feed, wenn"
 
@@ -1000,6 +924,9 @@ msgstr "Tabellenblatt herunterladen"
 msgid "Download"
 msgstr "Herunterladen"
 
+msgid "No special mail tags available."
+msgstr "Keine speziellen Mail-Tags verfügbar."
+
 msgid ""
 "Map special mail tags with custom header name and save automatically to google "
 "sheet. "
@@ -1045,6 +972,9 @@ msgstr "Bulk-Aktionen"
 
 msgid "Delete"
 msgstr "Löschen"
+
+msgid "Spread Sheet"
+msgstr "Tabellenblatt"
 
 msgid "Apply"
 msgstr "Anwenden"
@@ -1124,6 +1054,9 @@ msgstr "Details"
 msgid "No error logs found."
 msgstr "Keine Fehlerprotokolle gefunden."
 
+msgid "%s item"
+msgstr "%s Element"
+
 msgid "Please rate"
 msgstr "Bitte bewerten"
 
@@ -1148,6 +1081,9 @@ msgstr "Plugins"
 msgid "Contact Forms (CF7) connected with Google Sheets."
 msgstr "Kontaktformulare (CF7) verbunden mit Google Sheets."
 
+msgid "Not valid contact form"
+msgstr "Nicht gültiges Kontaktformular"
+
 msgid "Back to Forms"
 msgstr "Zurück zu Formularen"
 
@@ -1159,6 +1095,29 @@ msgstr "Felder-Box nach unten verschieben"
 
 msgid "Toggle panel: Fields"
 msgstr "Panel umschalten: Felder"
+
+msgid "Sending entries to Google Sheets in bulk is available in the Pro version."
+msgstr ""
+"Das Senden von Einträgen in großen Mengen an Google Sheets ist in der Pro-Version "
+"verfügbar."
+
+msgid "Single Sheet connection Sync Error:"
+msgstr "Fehler beim Synchronisieren der Einzelblattverbindung:"
+
+msgid "Data synced successfully for Single Sheet Connection."
+msgstr "Daten erfolgreich für die Einzelblattverbindung synchronisiert."
+
+msgid "Unknown response from Google Sheets API for Single Sheet Connection."
+msgstr "Unbekannte Antwort von der Google Sheets API für die Einzelblattverbindung."
+
+msgid "Multi Sheet connection Sync Error:"
+msgstr "Fehler beim Synchronisieren der Mehrblattverbindung:"
+
+msgid "Data synced successfully for Multi Sheet Connection."
+msgstr "Daten erfolgreich für die Mehrblattverbindung synchronisiert."
+
+msgid "Unknown response from Google Sheets API for Multi Sheet Connection."
+msgstr "Unbekannte Antwort von der Google Sheets API für die Mehrblattverbindung."
 
 msgid "Name"
 msgstr "Name"
@@ -1215,6 +1174,9 @@ msgstr "Integration mit Google (Bestehende Methode)"
 msgid "Integration with Google (Service Method)"
 msgstr "Integration mit Google (Service-Methode)"
 
+msgid "Integration of Contact Form with Google Sheet"
+msgstr "Integration des Kontaktformulars mit Google Sheets"
+
 msgid "Docs & Troubleshooting"
 msgstr "Dokumente & Fehlersuche"
 
@@ -1235,6 +1197,18 @@ msgstr "Zusätzliche Ressourcen"
 
 msgid "Integration with Google (Manual Method)"
 msgstr "Integration mit Google (Manuelle Methode)"
+
+msgid "Plugin Settings – PRO Version"
+msgstr "Plugin-Einstellungen – PRO-Version"
+
+msgid "Role Settings – PRO Version"
+msgstr "Rolleneinstellungen – PRO-Version"
+
+msgid "CF7 Database – PRO Version"
+msgstr "CF7-Datenbank – PRO-Version"
+
+msgid "CF7 Conditional Logic – PRO Version"
+msgstr "CF7-Bedingte Logik – PRO-Version"
 
 msgid "Plugins by Category"
 msgstr "Plugins nach Kategorie"
@@ -1293,6 +1267,9 @@ msgstr ""
 
 msgid "Form"
 msgstr "Formular"
+
+msgid "All Forms"
+msgstr "Alle Formulare"
 
 msgid "Total Entries"
 msgstr "Gesamteinträge"
@@ -1414,6 +1391,9 @@ msgstr "Sie haben keine Berechtigung, das Plugin zu installieren."
 
 msgid "Missing required parameters"
 msgstr "Fehlende erforderliche Parameter"
+
+msgid "The requested package is not from a trusted source."
+msgstr "Das angeforderte Paket stammt nicht von einer vertrauenswürdigen Quelle."
 
 msgid "Installation failed: "
 msgstr "Installation fehlgeschlagen: "
@@ -1752,6 +1732,12 @@ msgstr "Sind Sie sicher, dass Sie dieses Plugin deaktivieren möchten?"
 msgid "Cancel"
 msgstr "Abbrechen"
 
+msgid ""
+"You`re using CF7 Google Sheet Connector Lite. To unlock more features consider "
+msgstr ""
+"Sie verwenden CF7 Google Sheet Connector Lite. Um weitere Funktionen "
+"freizuschalten, ziehen Sie in Betracht "
+
 msgid "upgrading to Pro"
 msgstr "ein Upgrade auf Pro"
 
@@ -1813,6 +1799,21 @@ msgstr "Erweiterungen erkunden"
 
 msgid "View Details"
 msgstr "Details anzeigen"
+
+msgid "Unlock Advance Features of CF7 Google Sheet Connector Pro"
+msgstr "Erweiterte Funktionen von CF7 Google Sheet Connector Pro freischalten"
+
+msgid ""
+"Use advanced features like Manual Authentication and automatic field mapping, no "
+"need to create columns in Google Sheets manually. Choose only the fields you need "
+"with simple toggles, use advanced tags, sync past form entries, and get priority "
+"support."
+msgstr ""
+"Nutzen Sie erweiterte Funktionen wie manuelle Authentifizierung und automatische "
+"Feldzuordnung, es ist nicht nötig, Spalten in Google Sheets manuell zu erstellen. "
+"Wählen Sie nur die benötigten Felder mit einfachen Schaltern aus, verwenden Sie "
+"erweiterte Tags, synchronisieren Sie frühere Formeinträge und erhalten Sie "
+"Prioritätsunterstützung."
 
 msgid "View License Types"
 msgstr "Lizenztypen anzeigen"
@@ -2033,6 +2034,9 @@ msgstr "Allgemeine Einstellungen"
 msgid "Role Permissions"
 msgstr "Rollenberechtigungen"
 
+msgid "Webhooks"
+msgstr "Webhooks"
+
 msgid "Version Control"
 msgstr "Versionskontrolle"
 
@@ -2100,6 +2104,12 @@ msgstr "Nicht verwendete Formulardaten löschen, um die Datenbanklast zu reduzie
 msgid "Save data successfully"
 msgstr "Daten erfolgreich speichern"
 
+msgid "Recent Entries"
+msgstr "Neueste Einträge"
+
+msgid "No entries have been recorded yet."
+msgstr "Es wurden noch keine Einträge aufgezeichnet."
+
 msgid "Field List - "
 msgstr "Feldliste - "
 
@@ -2108,6 +2118,12 @@ msgid ""
 msgstr ""
 "Mail-Tags mit benutzerdefiniertem Header-Namen verknüpfen und automatisch in "
 "Google Sheets speichern."
+
+msgid "GSheetConnector"
+msgstr "GSheetConnector"
+
+msgid "Close"
+msgstr "Schließen"
 
 msgid "Click Here Demo"
 msgstr "Hier klicken Demo"
@@ -2347,6 +2363,9 @@ msgstr ""
 "Dies ist der Ort, um verschiedene Aspekte des Themas zu referenzieren. Unsere "
 "Online-Dokumentation ist eine unglaubliche Ressource, um die Feinheiten zu lernen."
 
+msgid "Google Sheets Integration for CF7"
+msgstr "Google Sheets-Integration für CF7"
+
 msgid "Choose Google API Setting"
 msgstr "Google API-Einstellung wählen"
 
@@ -2354,8 +2373,21 @@ msgid "Manual Client/Secret Key (Use Your Google API Configuration)"
 msgstr ""
 "Manueller Client/Geheimschlüssel (Verwenden Sie Ihre Google API-Konfiguration)"
 
+msgid "Select how CF7 should authenticate with Google Sheets."
+msgstr "Wählen Sie aus, wie CF7 sich bei Google Sheets authentifizieren soll."
+
 msgid "Auto Setup"
 msgstr "Automatische Einrichtung"
+
+msgid ""
+"Sign in with your Google account to connect Contact Form 7 with Google Sheets. "
+"Once connected, your data syncs based on your settings. Learn more in the "
+"documentation"
+msgstr ""
+"Melden Sie sich mit Ihrem Google-Konto an, um Contact Form 7 mit Google Sheets zu "
+"verbinden. Nach der Verbindung werden Ihre Daten basierend auf Ihren "
+"Einstellungen synchronisiert. Weitere Informationen finden Sie in der "
+"Dokumentation"
 
 msgid "click here"
 msgstr "hier klicken"
@@ -2388,8 +2420,35 @@ msgstr ""
 "Dies ermöglicht es dem Plugin, Ihre Formulardaten sicher mit Google Sheets zu "
 "synchronisieren."
 
+msgid ""
+"<p class=\"fw-400 text-dark\"><strong>Google Drive</strong> and <strong>Google "
+"Sheets</strong> permissions were not granted during authentication with Google.</"
+"p>\n"
+"\n"
+"                                        <p class=\"fw-400 text-"
+"dark\"><strong>Refer to Step 4 in the Connection Guide shown alongside.</"
+"strong><br> Then, deactivate the connection and re-authorize it, ensuring both "
+"Google Drive and Google Sheets permissions are enabled.</p>"
+msgstr ""
+"<p class=\"fw-400 text-dark\"><strong>Google Drive</strong> und <strong>Google "
+"Sheets</strong> Berechtigungen wurden während der Authentifizierung mit Google "
+"nicht gewährt.</p>\n"
+"\n"
+"                                        <p class=\"fw-400 text-"
+"dark\"><strong>Siehe Schritt 4 im Verbindungsleitfaden, der nebenstehend "
+"angezeigt wird.</strong><br> Deaktivieren Sie dann die Verbindung und "
+"autorisieren Sie sie neu, wobei Sie sicherstellen, dass sowohl Google Drive- als "
+"auch Google Sheets-Berechtigungen aktiviert sind.</p>"
+
 msgid "Connected"
 msgstr "Verbunden"
+
+msgid ""
+"Updated Google API credentials are available. Reconnecting your Google account "
+"will apply them."
+msgstr ""
+"Aktualisierte Google API-Anmeldeinformationen sind verfügbar. Eine erneute "
+"Verbindung Ihres Google-Kontos wird diese anwenden."
 
 msgid ""
 "Authentication failed. Your Google access token may be expired or invalid. Please "
@@ -2413,6 +2472,9 @@ msgstr "Mit Google anmelden"
 
 msgid "Client Token"
 msgstr "Client-Token"
+
+msgid "Sign in with Google again"
+msgstr "Melden Sie sich erneut bei Google an"
 
 msgid "Save Client Token"
 msgstr "Client-Token speichern"
@@ -2522,6 +2584,21 @@ msgstr "Ihr Google-Konto ist jetzt erfolgreich verbunden."
 msgid "Manual Google Sheets Integration"
 msgstr "Manuelle Google Sheets-Integration"
 
+msgid ""
+"Connect CF7 to Google Sheets using your own Google Cloud project.\n"
+"\n"
+"                        Ideal for advanced users who need full API control, "
+"custom OAuth setup,\n"
+"\n"
+"                        and independent credential management."
+msgstr ""
+"Verbinden Sie CF7 mit Google Sheets über Ihr eigenes Google Cloud-Projekt.\n"
+"\n"
+"                        Ideal für fortgeschrittene Benutzer, die vollständige API-"
+"Kontrolle, benutzerdefinierte OAuth-Einrichtung,\n"
+"\n"
+"                        und unabhängige Anmeldeinformationen benötigen."
+
 msgid "Custom API Credentials"
 msgstr "Benutzerdefinierte API-Anmeldeinformationen"
 
@@ -2568,6 +2645,15 @@ msgstr "Pro-Funktionen anzeigen"
 msgid "Service Account Google Sheets Integration"
 msgstr "Servicekonto Google Sheets-Integration"
 
+msgid ""
+"Securely connect CF7 to Google Sheets using a Google Cloud Service Account JSON "
+"key. Ideal for automated server-to-server syncing without requiring manual Google "
+"login."
+msgstr ""
+"Stellen Sie eine sichere Verbindung zwischen CF7 und Google Sheets über einen "
+"JSON-Schlüssel für das Google Cloud-Servicekonto her. Ideal für automatisierte "
+"Server-zu-Server-Synchronisierung ohne manuelle Google-Anmeldung."
+
 msgid "Secure JSON Authentication"
 msgstr "Sichere JSON-Authentifizierung"
 
@@ -2610,6 +2696,15 @@ msgstr ""
 
 msgid "Deactivate Integration"
 msgstr "Integration deaktivieren"
+
+msgid ""
+"Are you sure you want to deactivate Google Sheets integration?\n"
+"\n"
+"            This will stop syncing your form entries."
+msgstr ""
+"Sind Sie sicher, dass Sie die Google Sheets-Integration deaktivieren möchten?\n"
+"\n"
+"            Damit wird die Synchronisierung Ihrer Formulareinträge gestoppt."
 
 msgid ""
 "Manage the notices displayed on your connected forms and your website’s Privacy "
@@ -2672,6 +2767,11 @@ msgstr ""
 msgid "Display On"
 msgstr "Anzeigen auf"
 
+msgid "Shown automatically on your site’s designated Privacy Policy page:"
+msgstr ""
+"Automatisch auf der angegebenen Datenschutzrichtlinien-Seite Ihrer Website "
+"angezeigt:"
+
 msgid "View Privacy Policy Page"
 msgstr "Datenschutzrichtlinie-Seite ansehen"
 
@@ -2682,6 +2782,14 @@ msgstr ""
 "Es wurde keine Datenschutzbestimmungen-Seite ausgewählt. Bitte konfiguriere eine "
 "in den Einstellungen → Datenschutz."
 
+msgid ""
+"Customize this message to match your website`s data practices. The notice is "
+"displayed according to the setting selected above."
+msgstr ""
+"Passen Sie diese Nachricht an, um den Datenschutzpraktiken Ihrer Website zu "
+"entsprechen. Die Benachrichtigung wird entsprechend der oben ausgewählten "
+"Einstellung angezeigt."
+
 msgid "GDPR Notices"
 msgstr "DSGVO-Hinweise"
 
@@ -2690,6 +2798,9 @@ msgstr "Formularvorschau"
 
 msgid "No Contact Form 7 forms found."
 msgstr "Keine Contact Form 7-Formulare gefunden."
+
+msgid "Save Settings sucessfull."
+msgstr "Einstellungen erfolgreich gespeichert."
 
 msgid "Unlock Role-Based Access Control"
 msgstr "Rollenbasierten Zugriff freischalten"
@@ -2753,6 +2864,13 @@ msgstr "Verantwortung der Administratoren aufrechterhalten"
 
 msgid "Access Management"
 msgstr "Zugriffsverwaltung"
+
+msgid ""
+"Plugin Access controls main plugin settings, while Form Permissions controls "
+"access inside Contact Form 7 forms."
+msgstr ""
+"Plugin-Zugriffsrechte steuern die Haupteinstellungen des Plugins, während die "
+"Formulareinstellungen den Zugriff innerhalb der Contact Form 7-Formulare steuern."
 
 msgid "Plugin Access Control"
 msgstr "Plugin-Zugriffskontrolle"
@@ -2920,6 +3038,12 @@ msgstr "Navigieren Sie zu Dienstkonten"
 msgid "Step-2 Create a New Service Account"
 msgstr "Schritt-2 Ein neues Dienstkonto erstellen"
 
+msgid ""
+"Click Create Service Account and enter a meaningful name like ex.CF7 Forms GSheet."
+msgstr ""
+"Klicken Sie auf Dienstkonto erstellen und geben Sie einen aussagekräftigen Namen "
+"wie z.B. CF7 Forms GSheet ein."
+
 msgid "Create a Service Account"
 msgstr "Ein Dienstkonto erstellen"
 
@@ -2972,6 +3096,88 @@ msgstr ""
 "Dieser Leitfaden zeigt, wie Sie Ihr Google Sheet mit dem verbundenen Dienstkonto "
 "teilen und Bearbeitungszugriff für eine nahtlose Synchronisierung gewähren."
 
+msgid "Webhooks Integrations"
+msgstr "Webhook-Integrationen"
+
+msgid "+ Add Webhook"
+msgstr "+ Webhook hinzufügen"
+
+msgid "- Close"
+msgstr "- Schließen"
+
+msgid "Webhook Name"
+msgstr "Webhook-Name"
+
+msgid "Enter webhook name"
+msgstr "Webhook-Namen eingeben"
+
+msgid "Select Form"
+msgstr "Formular auswählen"
+
+msgid "Please select this field"
+msgstr "Bitte dieses Feld auswählen."
+
+msgid "Submit"
+msgstr "Absenden"
+
+msgid "Webhook URL"
+msgstr "Webhook-URL"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "No webhooks found."
+msgstr "Keine Webhooks gefunden."
+
+msgid "URL not set"
+msgstr "URL nicht festgelegt"
+
+msgid "Set the webhook URL to enable this webhook."
+msgstr "Setzen Sie die Webhook-URL, um diesen Webhook zu aktivieren."
+
+msgid "Enable or disable this webhook"
+msgstr "Aktivieren oder Deaktivieren dieses Webhooks"
+
+msgid "Edit"
+msgstr "Bearbeiten"
+
+msgid "%d webhook"
+msgstr "%d Webhook"
+
+msgid "Delete Webhook"
+msgstr "Webhook löschen"
+
+msgid "Are you sure you want to delete this webhook?"
+msgstr "Sind Sie sicher, dass Sie diesen Webhook löschen möchten?"
+
+msgid "Back to List"
+msgstr "Zurück zur Liste"
+
+msgid "Form Field"
+msgstr "Formularfeld"
+
+msgid "Webhook Key"
+msgstr "Webhook-Schlüssel"
+
+msgid "Edit Webhook"
+msgstr "Webhook bearbeiten"
+
+msgid "Enter the webhook name and URL to enable this webhook."
+msgstr ""
+"Geben Sie den Webhook-Namen und die URL ein, um diesen Webhook zu aktivieren."
+
+msgid "Enable Webhook"
+msgstr "Webhook aktivieren"
+
+msgid "Add Field"
+msgstr "Feld hinzufügen"
+
+msgid "Send Test Data"
+msgstr "Testdaten senden"
+
+msgid "Webhook Notes"
+msgstr "Webhook-Notizen"
+
 msgid "Sheet Sync Feeds"
 msgstr "Sheet Sync Feeds"
 
@@ -2998,9 +3204,6 @@ msgstr ""
 "Geben Sie den Feed-Namen ein, um die Formularübermittlungen in Echtzeit mit "
 "Google Sheets zu synchronisieren."
 
-msgid "Submit"
-msgstr "Absenden"
-
 msgid "Form ID"
 msgstr "Formular-ID"
 
@@ -3009,6 +3212,15 @@ msgstr "Zeitstempel"
 
 msgid "Connected Sheet"
 msgstr "Verbundenes Sheet"
+
+msgid "cf7 test"
+msgstr "cf7 test"
+
+msgid "contact 4"
+msgstr "kontakt 4"
+
+msgid "May 9, 2026 7:38 pm (Asia/Kolkata)"
+msgstr "9. Mai 2026, 19:38 Uhr (Asien/Kolkata)"
 
 msgid "No spreadsheet connected"
 msgstr "Keine Tabelle verbunden"
@@ -3083,6 +3295,79 @@ msgstr "Alle Felder auswählen"
 msgid "Enter a value"
 msgstr "Geben Sie einen Wert ein"
 
+msgid "Entry ID"
+msgstr "Eintrags-ID"
+
+msgid "The webhook URL returned HTTP status %d."
+msgstr "Die Webhook-URL hat den HTTP-Status %d zurückgegeben."
+
+msgid "Something went wrong. Please try again."
+msgstr "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut."
+
+msgid "This form has no fields to send."
+msgstr "Dieses Formular hat keine Felder zu senden."
+
+msgid "You do not have permission to manage webhooks."
+msgstr "Sie haben keine Berechtigung, Webhooks zu verwalten."
+
+msgid "The selected form could not be loaded."
+msgstr "Das ausgewählte Formular konnte nicht geladen werden."
+
+msgid "Could not save the webhook. Please try again."
+msgstr "Webhook konnte nicht gespeichert werden. Bitte versuchen Sie es erneut."
+
+msgid "Webhook name and URL are required."
+msgstr "Webhook-Name und URL sind erforderlich."
+
+msgid "Enter a valid public https:// URL."
+msgstr "Geben Sie eine gültige öffentliche https:// URL ein."
+
+msgid "The selected form has no fields to send."
+msgstr "Das ausgewählte Formular hat keine Felder zu senden."
+
+msgid "Turn on Enable Webhook to send test data."
+msgstr "Aktivieren Sie die Webhook-Funktion, um Testdaten zu senden."
+
+msgid "Sample value for %s"
+msgstr "Beispielformat für %s"
+
+msgid "Test data sent successfully."
+msgstr "Testdaten erfolgreich gesendet."
+
+msgid "Set the webhook URL before enabling this webhook."
+msgstr "Setzen Sie die Webhook-URL, bevor Sie diesen Webhook aktivieren."
+
+msgid "Could not update the webhook status. Please try again."
+msgstr ""
+"Status des Webhooks konnte nicht aktualisiert werden. Bitte versuchen Sie es "
+"erneut."
+
+msgid "Could not delete the webhook. Please try again."
+msgstr "Webhook konnte nicht gelöscht werden. Bitte versuchen Sie es erneut."
+
+msgid "The spreadsheet returned no worksheets."
+msgstr "Die Tabelle hat keine Arbeitsblätter zurückgegeben."
+
+msgid "Unexpected response from the Google Sheets API."
+msgstr "Unerwartete Antwort von der Google Sheets API."
+
+msgid "The configured worksheet tab could not be found in the spreadsheet."
+msgstr ""
+"Der konfigurierte Arbeitsblatt-Tab konnte in der Tabelle nicht gefunden werden."
+
+msgid ""
+"The worksheet has no header row, so submitted fields cannot be mapped to columns."
+msgstr ""
+"Das Arbeitsblatt hat keine Kopfzeile, daher können die eingereichten Felder nicht "
+"den Spalten zugeordnet werden."
+
+msgid ""
+"The row was appended starting at column %1$s instead of column A (%2$s); "
+"realigning it under the header row."
+msgstr ""
+"Die Zeile wurde ab Spalte %1$s anstelle von Spalte A (%2$s) angehängt; sie wird "
+"unter der Kopfzeile neu ausgerichtet."
+
 msgid "https://wordpress.org/plugins/cf7-google-sheets-connector/"
 msgstr "https://wordpress.org/plugins/cf7-google-sheets-connector/"
 
@@ -3092,9 +3377,6 @@ msgid ""
 msgstr ""
 "Verbinden Sie das Kontaktformular 7 mit Google Sheets und senden Sie "
 "Formulareinreichungen in Echtzeit an Google Sheets."
-
-msgid "GSheetConnector"
-msgstr "GSheetConnector"
 
 msgid "https://www.gsheetconnector.com/"
 msgstr "https://www.gsheetconnector.com/"

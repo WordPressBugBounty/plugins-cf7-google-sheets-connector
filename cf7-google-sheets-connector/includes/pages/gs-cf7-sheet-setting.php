@@ -25,6 +25,7 @@ switch ( $gscf7_active_tab ) {
 		$gscf7_sub_tabs = array(
 			'general_settings' => esc_html__( 'General Settings', 'cf7-google-sheets-connector' ),
 			'role_settings'    => esc_html__( 'Role Permissions', 'cf7-google-sheets-connector' ),
+			'webhooks'         => esc_html__( 'Webhooks', 'cf7-google-sheets-connector' ),
 			'beta_version'     => esc_html__( 'Version Control', 'cf7-google-sheets-connector' ),
 			// 'system_status' => esc_html__('System Status', 'cf7-google-sheets-connector'),
 		);
@@ -41,6 +42,9 @@ switch ( $gscf7_active_tab ) {
 				break;
 			case 'role_settings':
 				include GS_CONNECTOR_PATH . 'includes/pages/gs-role-settings.php';
+				break;
+			case 'webhooks':
+				include GS_CONNECTOR_PATH . 'includes/pages/gs-webhooks.php';
 				break;
 			case 'beta_version':
 				include GS_CONNECTOR_PATH . 'includes/pages/gs-beta-version.php';

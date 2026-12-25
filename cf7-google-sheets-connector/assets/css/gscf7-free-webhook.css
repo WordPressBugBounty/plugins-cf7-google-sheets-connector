@@ -1,0 +1,100 @@
+/* Settings > Webhooks (free version) */
+.gscf7-free .gscf7-wh { background: #fff; margin-top: 20px; }
+.gscf7-free .gscf7-wh-header { display: flex; justify-content: space-between; align-items: center; gap: 15px; flex-wrap: wrap; }
+.gscf7-free .gscf7-wh-add[hidden],
+.gscf7-free .gscf7-wh-required[hidden],
+.gscf7-free .gscf7-wh-popup[hidden] { display: none; }
+.gscf7-free .gscf7-wh-control { display: flex; flex-direction: column; gap: 5px; margin-bottom: 15px; }
+.gscf7-free .gscf7-wh-control label { font-weight: 600; }
+.gscf7-free .gscf7-wh-control input,
+.gscf7-free .gscf7-wh-control select { width: 100%; max-width: 100%; font-weight: 400; }
+.gscf7-free .gscf7-wh-enable { display: flex; align-items: center; gap: 8px; margin-bottom: 15px; }
+.gscf7-free .gscf7-wh-enable.is-locked { cursor: not-allowed; }
+.gscf7-free .gscf7-wh-table { width: 100%; border-collapse: collapse; margin: 10px 0; }
+.gscf7-free .gscf7-wh-table th,
+.gscf7-free .gscf7-wh-table td { text-align: left; padding: 10px; border-bottom: 1px solid #e5e7eb; vertical-align: top; }
+.gscf7-free .gscf7-wh-table td input[type="text"] { width: 100%; }
+.gscf7-free .gscf7-wh-table input:disabled { background: #f9fafb; color: #4b5563; opacity: 1; cursor: not-allowed; }
+.gscf7-free .gscf7-wh-hint { margin: 0 0 8px; color: #6b7280; font-size: 14px; }
+.gscf7-free .gscf7-wh-columns { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 30px; }
+.gscf7-free .gscf7-wh-notes { background: #f8fafc; border: 1px solid #e5e7eb; border-radius: 8px; padding: 5px 20px; align-self: start; }
+.gscf7-free .gscf7-wh-notes ul { list-style: disc; padding-left: 18px; }
+.gscf7-free .gscf7-wh-notes li { margin-bottom: 8px; }
+.gscf7-free .gscf7-wh-format { margin: 20px 0; }
+.gscf7-free .gscf7-wh-format label { margin-right: 20px; }
+.gscf7-free .gscf7-wh-message { margin: 10px 0; }
+.gscf7-free .gscf7-wh-message:empty { display: none; }
+.gscf7-free .gscf7-wh-message.is-success { color: #155724; background: #d4edda; padding: 10px; border-radius: 6px; }
+.gscf7-free .gscf7-wh-message.is-error { color: #721c24; background: #f8d7da; padding: 10px; border-radius: 6px; }
+.gscf7-free .gscf7-wh-actions { display: flex; gap: 10px; justify-content: flex-end; align-items: center; }
+.gscf7-free .gscf7-wh-docs { display: inline-flex; align-items: center; gap: 6px; }
+.gscf7-free .gscf7-wh .is-busy::after { content: ""; display: inline-block; width: 12px; height: 12px; margin-left: 8px; vertical-align: -2px; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: gscf7-wh-spin 0.7s linear infinite; }
+@keyframes gscf7-wh-spin { to { transform: rotate(360deg); } }
+
+/* Back to List */
+.gscf7-free a.gscf7-wh-back { display: inline-flex; align-items: center; gap: 12px; margin: 0 0 25px; padding: 10px 24px 10px 26px; background: #199436; border: 1px solid #199436; border-radius: 6px; color: #fff; font-size: 16px; font-weight: 500; text-decoration: none; white-space: nowrap; }
+.gscf7-free a.gscf7-wh-back:hover,
+.gscf7-free a.gscf7-wh-back:focus { background: #147a2c; border-color: #147a2c; color: #fff; }
+
+/* The editor and the "not found" notice sit in the card */
+.gscf7-free .gscf7-wh:not(.gscf7-wh--list) { border-radius: 8px; box-shadow: 0 2px 9px rgba(20, 27, 56, 0.1); margin: 20px 15px 0; padding: 24px 40px 30px; }
+
+/* List */
+.gscf7-free .gscf7-wh--list { border-radius: 8px; box-shadow: 0 2px 9px rgba(20, 27, 56, 0.1); margin: 20px 15px 0; padding: 24px 40px 30px; }
+.gscf7-free .gscf7-wh--list .gscf7-wh-header { margin-bottom: 20px; }
+.gscf7-free .gscf7-wh--list .gscf7-wh-header .heading { margin: 0 0 2px; }
+.gscf7-free .gscf7-wh--list .gscf7-wh-header p { margin: 0; font-size: 14px; }
+.gscf7-free .gscf7-wh-add-fields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 15px; align-items: start; }
+.gscf7-free .gscf7-wh-add-fields input,
+.gscf7-free .gscf7-wh-add-fields select { box-sizing: border-box; width: 100%; max-width: 100%; height: 42px; margin-top: 5px; }
+.gscf7-free .gscf7-wh-add-fields > button { justify-self: start; margin-top: 26px; }
+.gscf7-free .gscf7-wh-required { color: #dc3545; font-size: 13px; margin-top: 4px; }
+.gscf7-free .gscf7-wh-list-wrap { border: 1px solid #e5e7eb; border-radius: 10px; max-height: 332px; overflow: auto; }
+.gscf7-free .gscf7-wh-list-table { width: 100%; min-width: 820px; border-collapse: collapse; }
+.gscf7-free .gscf7-wh-list-table th,
+.gscf7-free .gscf7-wh-list-table td { padding: 20px 24px; text-align: left; vertical-align: middle; }
+.gscf7-free .gscf7-wh-list-table th { position: sticky; top: 0; z-index: 1; padding-top: 14px; padding-bottom: 14px; background: #f9fafb; color: #4b5563; font-size: 13px; font-weight: 600; }
+.gscf7-free .gscf7-wh-list-table td { border-top: 1px solid #e5e7eb; color: #1f2937; font-size: 14px; }
+.gscf7-free .gscf7-wh-list-table tbody tr { height: 70px; }
+.gscf7-free .gscf7-wh-col-name { width: 16%; }
+.gscf7-free .gscf7-wh-col-url { width: 28%; }
+.gscf7-free .gscf7-wh-col-form { width: 14%; }
+.gscf7-free .gscf7-wh-col-format { width: 12%; }
+.gscf7-free .gscf7-wh-col-status { width: 15%; }
+.gscf7-free .gscf7-wh-list-name { font-weight: 600; word-break: break-word; }
+.gscf7-free .gscf7-wh-list-url { word-break: break-all; }
+.gscf7-free .gscf7-wh-list-url[data-full-url] { cursor: pointer; }
+/* Added to <body> by JS, so not scoped under .gscf7-free. */
+.gscf7-wh-tooltip { position: fixed; z-index: 100000; max-width: 480px; padding: 8px 12px; background: #111827; border-radius: 6px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); color: #fff; font-size: 13px; line-height: 1.5; pointer-events: none; word-break: break-all; }
+.gscf7-free .gscf7-wh-muted,
+.gscf7-free .gscf7-wh-list-table .gscf7-wh-empty { color: #6b7280; }
+.gscf7-free .gscf7-wh-list-table .gscf7-wh-empty { text-align: center; }
+.gscf7-free .gscf7-wh-badge { display: inline-block; box-sizing: border-box; min-width: 92px; padding: 5px 12px; border-radius: 999px; background: #eef2ff; color: #3730a3; font-size: 12px; font-weight: 600; text-align: center; }
+.gscf7-free .gscf7-wh-switch { display: inline-block; position: relative; width: 40px; height: 21px; cursor: pointer; }
+.gscf7-free .gscf7-wh-switch input { position: absolute; width: 0; height: 0; margin: 0; opacity: 0; }
+.gscf7-free .gscf7-wh-slider { position: absolute; inset: 0; border-radius: 999px; background: #d1d5db; transition: background 0.15s ease; }
+.gscf7-free .gscf7-wh-slider::after { content: ""; position: absolute; top: 2px; left: 2px; width: 17px; height: 17px; border-radius: 50%; background: #fff; transition: transform 0.15s ease; }
+.gscf7-free .gscf7-wh-switch input:checked + .gscf7-wh-slider { background: #199436; }
+.gscf7-free .gscf7-wh-switch input:checked + .gscf7-wh-slider::after { transform: translateX(19px); }
+.gscf7-free .gscf7-wh-switch input:focus-visible + .gscf7-wh-slider { outline: 2px solid #2271b1; outline-offset: 2px; }
+.gscf7-free .gscf7-wh-switch input:disabled + .gscf7-wh-slider { cursor: wait; opacity: 0.6; }
+.gscf7-free .gscf7-wh-switch.is-locked,
+.gscf7-free .gscf7-wh-switch.is-locked input:disabled + .gscf7-wh-slider { cursor: not-allowed; }
+.gscf7-free .gscf7-wh-row-actions { display: flex; align-items: center; gap: 12px; }
+.gscf7-free .gscf7-wh-icon { padding: 2px; border: 0; background: transparent; cursor: pointer; font-size: 17px; line-height: 1; text-decoration: none; }
+.gscf7-free .gscf7-wh-icon--edit,
+.gscf7-free .gscf7-wh-icon--edit:hover,
+.gscf7-free .gscf7-wh-icon--edit:focus { color: #3b82f6; }
+.gscf7-free .gscf7-wh-delete { color: #dc3545; }
+.gscf7-free .gscf7-wh-icon:hover { opacity: 0.7; }
+.gscf7-free .gscf7-wh-icon:disabled { cursor: wait; opacity: 0.4; }
+.gscf7-free .gscf7-wh-count { margin-top: 16px; color: #6b7280; font-size: 13px; }
+@media (max-width: 960px) {
+  .gscf7-free .gscf7-wh-columns { grid-template-columns: 1fr; }
+  .gscf7-free .gscf7-wh-add-fields { grid-template-columns: 1fr; }
+  .gscf7-free .gscf7-wh--list,
+  .gscf7-free .gscf7-wh:not(.gscf7-wh--list) { padding: 16px; }
+}
+
+.gscf7-free .gscf7-wh-add-row{display:inline-block;padding:7px 14px;margin-top:10px;border:1px solid #1e9a3a;border-radius:6px;background:#fff;color:#1e7e34;font-weight:600;cursor:pointer}
+.gscf7-free .gscf7-wh-add-row:hover{background:#eef8f0}

@@ -1,0 +1,208 @@
+.gscf7-free .gscf7-free-gn-activate-banner {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  background: linear-gradient(90deg, #eff6ff, #ffffff);
+  border: 1px solid #bfdbfe;
+  border-radius: 10px;
+  padding: 5px 18px;
+  margin: 40px 20px 20px;
+  position: relative;
+}
+
+.gscf7-free .gscf7-free-gn-upgrade-banner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: linear-gradient(90deg, #ecfdf5, #ffffff);
+  border: 1px solid #bbf7d0;
+  border-radius: 10px;
+  position: relative;
+  margin: 40px 20px 20px;
+}
+
+.gscf7-free .gscf7-free-gn-activate-logo img {
+  width: 100%;
+  max-width: 240px;
+  object-fit: contain;
+}
+.gscf7-free .gscf7-free-gn-activate-content-header {
+  margin: 0 0 4px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #1e3a8a;
+  line-height: normal;
+}
+.gscf7-free .gscf7-free-gn-upgrade-heading {
+  margin: 0 0 4px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #065f46;
+  line-height: normal;
+}
+.gscf7-free .gscf7-free-gn-btn-later {
+  background: transparent;
+  border: none;
+  font-size: 13px;
+  color: #374151;
+  cursor: pointer;
+}
+.gscf7-free .gscf7-free-gn-btn-later:hover {
+  text-decoration: underline;
+}
+.gscf7-free .gscf7-free-gn-dismiss-btn:hover {
+  background: #f3f4f6;
+  border-color: #9ca3af;
+}
+.gscf7-free .gscf7-free-gn-activate-actions,
+.gscf7-free .gscf7-free-gn-upgrade-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+  align-items: center;
+}
+
+.gscf7-free .gscf7-free-gn-btn-activate {
+  background: #2563eb;
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  transition: background 0.2s ease;
+}
+.gscf7-free .gscf7-free-gn-btn-upgrade {
+  background: #199436;
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  transition: background 0.2s ease;
+}
+.gscf7-free .gscf7-free-gn-btn-upgrade:hover {
+  background: #15803d;
+  color: white;
+}
+
+.gscf7-free .gscf7-free-gn-btn-activate:hover {
+  background: #1d4ed8;
+  color: white;
+}
+.gscf7-free .gscf7-free-gn-btn-secondary:hover {
+  text-decoration: underline;
+  color: #000;
+}
+
+.gscf7-free .gscf7-free-gn-btn-secondary {
+  text-decoration: underline;
+
+  color: #000;
+}
+
+.gscf7-free .gscf7-free-gn-dismiss-btn {
+  background: transparent;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 5px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #374151;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.gscf7-free .gscf7-free-gn-upgrade-close {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  font-size: 16px;
+  color: #787c82;
+}
+
+/* ---------- Responsive ---------- */
+.gscf7-free {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.gscf7-free .gscf7-free-gn-activate-banner,
+.gscf7-free .gscf7-free-gn-upgrade-banner {
+  box-sizing: border-box;
+}
+
+.gscf7-free .gscf7-free-gn-activate-logo {
+  flex-shrink: 0;
+}
+
+.gscf7-free .gscf7-free-gn-activate-content,
+.gscf7-free .gscf7-free-gn-upgrade-content {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding-right: 28px; /* keep text clear of the close button */
+}
+
+@media (max-width: 782px) {
+  .gscf7-free .gscf7-free-gn-activate-banner,
+  .gscf7-free .gscf7-free-gn-upgrade-banner {
+    gap: 14px;
+    margin: 20px 10px 15px;
+  }
+
+  .gscf7-free .gscf7-free-gn-activate-banner {
+    padding: 10px 14px;
+  }
+
+  .gscf7-free .gscf7-free-gn-activate-logo img {
+    max-width: 160px;
+  }
+}
+
+@media (max-width: 600px) {
+  .gscf7-free .gscf7-free-gn-activate-banner,
+  .gscf7-free .gscf7-free-gn-upgrade-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 14px;
+    margin-top: 60px;
+  }
+
+  .gscf7-free .gscf7-free-gn-activate-logo {
+    padding-right: 28px; /* close button clearance */
+  }
+
+  /* the logo image has built-in whitespace; trim it so the card isn't tall */
+  .gscf7-free .gscf7-free-gn-activate-logo img {
+    width: 150px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: -16px 0 -16px -12px;
+  }
+
+  .gscf7-free .gscf7-free-gn-activate-content,
+  .gscf7-free .gscf7-free-gn-upgrade-content {
+    padding-right: 0;
+    width: 100%;
+  }
+
+  .gscf7-free .gscf7-free-gn-activate-actions,
+  .gscf7-free .gscf7-free-gn-upgrade-actions {
+    gap: 8px;
+  }
+
+  .gscf7-free .gscf7-free-gn-btn-activate,
+  .gscf7-free .gscf7-free-gn-btn-upgrade {
+    display: inline-block;
+    text-align: center;
+  }
+}

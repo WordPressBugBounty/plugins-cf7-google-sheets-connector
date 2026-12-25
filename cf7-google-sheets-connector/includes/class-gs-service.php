@@ -1340,8 +1340,19 @@ class Gs_Connector_Service
 		try {
 			$msg = array();
 			check_ajax_referer('gs-ajax-nonce', 'security');
+
+			if (! current_user_can('manage_options')) {
+				wp_send_json_error(array('message' => __('Permission denied.', 'cf7-google-sheets-connector')), 403);
+			}
+
 			// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- OAuth callback from Google.
-			$method = isset($_POST['method_api_cf7']) ? sanitize_text_field(wp_unslash($_POST['method_api_cf7'])) : '';
+			$method = isset($_POST['method_api_cf7']) ? sanitize_key(wp_unslash($_POST['method_api_cf7'])) : '';
+
+			// Only the methods offered in the Integration tab's dropdown.
+			if (! in_array($method, array('cf7_existing', 'cf7_manual', 'cf7_service'), true)) {
+				wp_send_json_error(array('message' => __('Invalid authentication method.', 'cf7-google-sheets-connector')));
+			}
+
 			// Store the current selected method
 			update_option('gs_cf7_auth_method', $method);
 			wp_send_json_success();
@@ -1363,11 +1374,14 @@ class Gs_Connector_Service
 	public function gscf7_dismiss_notice_callback()
 	{
 		check_ajax_referer('gs-ajax-nonce', 'security');
-		if (! isset($_POST['key'])) {
+		if (! current_user_can('manage_options')) {
+			wp_send_json_error(array('message' => __('Permission denied.', 'cf7-google-sheets-connector')), 403);
+		}
+		$key = $this->gscf7_get_notice_key_from_request();
+		if ('' === $key) {
 			wp_send_json_error('Missing key');
 			return;
 		}
-		$key = sanitize_text_field(wp_unslash($_POST['key']));
 		update_option('gscf7_free_notice_' . $key, 'dismissed', false);
 		wp_send_json_success();
 	}
@@ -1496,13 +1510,34 @@ class Gs_Connector_Service
 	public function gscf7_snooze_notice_callback()
 	{
 		check_ajax_referer('gs-ajax-nonce', 'security');
-		if (! isset($_POST['key'])) {
+		if (! current_user_can('manage_options')) {
+			wp_send_json_error(array('message' => __('Permission denied.', 'cf7-google-sheets-connector')), 403);
+		}
+		$key = $this->gscf7_get_notice_key_from_request();
+		if ('' === $key) {
 			wp_send_json_error('Missing key');
 			return;
 		}
-		$key = sanitize_text_field(wp_unslash($_POST['key']));
 		update_option('gscf7_free_notice_' . $key . '_time', time(), false);
 		wp_send_json_success();
+	}
+
+	/**
+	 * Read the notice key posted by the dismiss/snooze buttons.
+	 *
+	 * Only the keys of the notices the settings screen actually renders are
+	 * accepted, so these endpoints cannot be used to create arbitrary
+	 * gscf7_free_notice_* options.
+	 *
+	 * @since 5.6.3
+	 * @return string Notice key, or '' when missing or unknown.
+	 */
+	private function gscf7_get_notice_key_from_request()
+	{
+		// phpcs:ignore WordPress.Security.NonceVerification.Missing -- Nonce verified by the calling AJAX handler.
+		$key = isset($_POST['key']) ? sanitize_key(wp_unslash($_POST['key'])) : '';
+
+		return in_array($key, array('review', 'addons', 'pro_upsell'), true) ? $key : '';
 	}
 
 	/**
@@ -2301,6 +2336,10 @@ class Gs_Connector_Service
 		// Nonce check
 		check_ajax_referer('gs-ajax-nonce', 'security');
 
+		if (! current_user_can('manage_options')) {
+			wp_send_json_error(array('error' => __('Permission denied.', 'cf7-google-sheets-connector')), 403);
+		}
+
 		global $wp_filesystem;
 
 		if (empty($wp_filesystem)) {
@@ -2573,6 +2612,11 @@ class Gs_Connector_Service
 			file_put_contents($htaccess_file, 'Options -Indexes');
 		endif;
 
+		// Blank index files stop directory listing on servers that ignore
+		// .htaccess (e.g. Nginx with autoindex on).
+		$this->gscf7_add_blank_index($upload['basedir'] . '/cf7gs');
+		$this->gscf7_add_blank_index($upload['path']);
+
 		$time_now = time();
 
 		$form = WPCF7_Submission::get_instance();
@@ -2583,6 +2627,21 @@ class Gs_Connector_Service
 			$uploads_stored = array();
 
 			if (! empty($files)) {
+				/*
+				 * Since 5.6.3 each submission's files are stored in their own
+				 * randomly named folder, so a file URL can no longer be guessed
+				 * from the upload time and the original file name. The file
+				 * name itself is unchanged (it is what the Google Sheet shows),
+				 * and files saved by earlier versions stay where they are.
+				 */
+				$random_dir = strtolower(wp_generate_password(20, false, false));
+				$upload['path'] .= '/' . $random_dir;
+				$upload['url']  .= '/' . $random_dir;
+
+				// Created on the first real file, so a form with an empty
+				// upload field does not leave empty folders behind.
+				$random_dir_ready = false;
+
 				foreach ($files as $name => $paths) {
 					// phpcs:ignore WordPress.Security.NonceVerification.Missing -- Read-only presence check on a Contact Form 7 submission already validated by CF7's own nonce handling; no data is taken from the superglobal.
 					if (! isset($_FILES[$name]) || empty($paths)) {
@@ -2594,6 +2653,14 @@ class Gs_Connector_Service
 					foreach ($paths as $path) {
 						if (! file_exists($path)) {
 							continue;
+						}
+
+						if (! $random_dir_ready) {
+							if (! wp_mkdir_p($upload['path'])) {
+								break 2;
+							}
+							$this->gscf7_add_blank_index($upload['path']);
+							$random_dir_ready = true;
 						}
 
 						$file_name       = sanitize_file_name(basename($path));
@@ -2608,6 +2675,23 @@ class Gs_Connector_Service
 
 				$this->gs_uploads = $uploads_stored;
 			}
+		}
+	}
+
+	/**
+	 * Create an empty index.php in a directory, if it does not have one.
+	 *
+	 * @since 5.6.3
+	 * @param string $dir Absolute directory path.
+	 * @return void
+	 */
+	private function gscf7_add_blank_index($dir)
+	{
+		$index_file = trailingslashit($dir) . 'index.php';
+
+		if (is_dir($dir) && ! file_exists($index_file)) {
+			// phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_file_put_contents -- Same approach as the .htaccess written above.
+			file_put_contents($index_file, "<?php\n// Silence is golden.\n");
 		}
 	}
 	public function get_special_mail_tags()
@@ -2631,6 +2715,9 @@ class Gs_Connector_Service
 		$next_entry_id = (int) $this->cfdb7_before_send_mail($form);
 
 		$submission = WPCF7_Submission::get_instance();
+
+		// Since 5.6.3: webhooks (Gs_Connector_Free_Webhook) send from here, whether or not the form has a sheet feed.
+		do_action('gscf7_submission_received', $form, $next_entry_id, $this->gs_uploads, 0);
 
 		global $wpdb;
 
@@ -6190,7 +6277,7 @@ class Gs_Connector_Service
 					$filtered    = array();
 
 					foreach ($rows as $row) {
-						$data       = @unserialize($row->value); // phpcs:ignore WordPress.PHP.NoSilencedErrors.Discouraged, WordPress.PHP.DiscouragedPHPFunctions.serialize_unserialize -- Matches this plugin's existing storage format.
+						$data       = @unserialize( $row->value, array( 'allowed_classes' => false ) ); // phpcs:ignore WordPress.PHP.NoSilencedErrors.Discouraged, WordPress.PHP.DiscouragedPHPFunctions.serialize_unserialize -- Matches this plugin's existing storage format.
 						$row_status = (is_array($data) && isset($data['cfdb7_status']) && 'read' === $data['cfdb7_status']) ? 'read' : 'unread';
 
 						if ('all' !== $status && $row_status !== $status) {

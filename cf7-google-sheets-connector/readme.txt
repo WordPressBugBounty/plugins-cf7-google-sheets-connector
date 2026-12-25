@@ -2,9 +2,9 @@
 Contributors: westerndeal, abdullah17
 Tags: cf7, contact form 7, google sheets, google sheets integration, form submissions
 Requires at least: 6.7
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 5.6.2
+Stable tag: 5.6.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -440,6 +440,15 @@ See the [Free vs PRO feature comparison](https://www.gsheetconnector.com/cf7-goo
 10. Plugin and System Information – View GSheetConnector, WordPress, PHP, and server environment information for troubleshooting and support.
 
 == Changelog ==
+
+= 5.6.3 (25-12-2026) =
+* Added: Webhooks (Settings > Webhooks) - one webhook, JSON or WordWrap format.
+* Added: Google authentication and review admin notices (hidden while Pro is active).
+* Security: Capability checks on remaining settings AJAX actions.
+* Security: Randomly named upload folders for form files.
+* Security: Stored entries read without PHP object restoration.
+* Fixed: Review notice not showing on the settings page.
+* Removed: Unused CSV export and bulk-append code.
 
 = 5.6.2 (21-11-2026) =
 * Added: Added "Powered by GSheetConnector" credit setting, shown after the form notice.

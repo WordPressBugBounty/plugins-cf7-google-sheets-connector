@@ -157,7 +157,7 @@ class GSCF7_FormEntry_Table extends WP_List_Table {
 			OBJECT
 		);
 
-		$first_row = isset( $results[0] ) ? unserialize( $results[0]->value ) : 0;
+		$first_row = isset( $results[0] ) ? unserialize( $results[0]->value, array( 'allowed_classes' => false ) ) : 0;
 
 		$columns = array();
 
@@ -579,7 +579,7 @@ class GSCF7_FormEntry_Table extends WP_List_Table {
 
 		foreach ( $results as $result ) {
 
-			$form_value = unserialize( $result->value );
+			$form_value = unserialize( $result->value, array( 'allowed_classes' => false ) );
 
 			$form_values = array();
 
@@ -720,7 +720,7 @@ class GSCF7_FormEntry_Table extends WP_List_Table {
 
 				$result_value = $results[0]->value;
 
-				$result_values = unserialize( $result_value );
+				$result_values = unserialize( $result_value, array( 'allowed_classes' => false ) );
 
 				if ( ! is_array( $result_values ) ) {
 					$result_values = array();
@@ -766,7 +766,7 @@ class GSCF7_FormEntry_Table extends WP_List_Table {
 
 				$result_value = $results[0]->value;
 
-				$result_values = unserialize( $result_value );
+				$result_values = unserialize( $result_value, array( 'allowed_classes' => false ) );
 
 				if ( ! is_array( $result_values ) ) {
 					$result_values = array();
@@ -802,7 +802,7 @@ class GSCF7_FormEntry_Table extends WP_List_Table {
 
 				$result_value = $results[0]->value;
 
-				$result_values = unserialize( $result_value );
+				$result_values = unserialize( $result_value, array( 'allowed_classes' => false ) );
 
 				if ( ! is_array( $result_values ) ) {
 					$result_values = array();

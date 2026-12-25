@@ -56,7 +56,7 @@ $gscf7_form_titles    = array(); // form_id => cached title.
 $gscf7_recent_entries = array(); // rows for the table (capped separately from the stats loop).
 
 foreach ($gscf7_rows as $gscf7_row) {
-	$gscf7_data   = @unserialize($gscf7_row->value); // phpcs:ignore WordPress.PHP.NoSilencedErrors.Discouraged, WordPress.PHP.DiscouragedPHPFunctions.serialize_unserialize -- Matches the storage format used across the rest of this plugin.
+	$gscf7_data   = @unserialize( $gscf7_row->value, array( 'allowed_classes' => false ) ); // phpcs:ignore WordPress.PHP.NoSilencedErrors.Discouraged, WordPress.PHP.DiscouragedPHPFunctions.serialize_unserialize -- Matches the storage format used across the rest of this plugin.
 	$gscf7_status = (is_array($gscf7_data) && isset($gscf7_data['cfdb7_status']) && 'read' === $gscf7_data['cfdb7_status']) ? 'read' : 'unread';
 
 	if ('read' === $gscf7_status) {

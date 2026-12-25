@@ -7,7 +7,6 @@ if ( ! class_exists( 'gscf7_error_logs' ) ) {
 	class gscf7_error_logs {
 
 		public function __construct() {
-			add_action( 'admin_post_gscf7_clear_logs', array( $this, 'clear_logs' ) );
 			add_action( 'admin_post_gscf7_download_logs', array( $this, 'download_logs' ) );
 		}
 		/*
